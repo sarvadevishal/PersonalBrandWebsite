@@ -1,0 +1,31 @@
+{
+  "slug": "agentic-ai-exposure-slower-job-posting-growth",
+  "date": "2026-11-29",
+  "title": "Study ties agentic AI exposure to 2.11% slower job posting growth",
+  "summary": "A new arXiv paper using OpenRouter token data and 34.8 million Lightcast job postings finds firms more exposed to agentic AI grew postings 2.11% slower over six months, mostly in non-senior roles.",
+  "tags": [
+    "Workforce",
+    "Enterprise adoption"
+  ],
+  "body": [
+    "A working paper posted to arXiv on November 20 tries to measure what agent adoption does to hiring across the whole economy, not one company at a time [1]. Nicola Borri, Anton Cheremukhin, Yukun Liu and Aleh Tsyvinski combine proprietary OpenRouter token data, covering more than 400 models and 1.1 quadrillion agentic tokens, with 34.8 million US job postings from Lightcast for public firms [1]. They find that a one standard deviation increase in a firm's agentic exposure predicts 2.11 percent lower growth in job postings over the next six months and 3.20 percent over nine months [1].",
+    "The exposure measure is indirect. It comes from how closely a firm's stock returns move with weekly agentic token consumption, which the authors check against AI deployment mentions in securities filings and earnings calls [1]. An event study around the release of Claude Code 2.0 finds that firms with higher exposure before the release saw 4.73 percent lower posting growth over the following six months, as wpnews reports from the paper [2]. Broad AI consumption showed no significant link once agentic exposure was controlled for [2].",
+    "The split matters more than the headline. The drop is concentrated in non-senior jobs, and the effect for senior jobs is not statistically significant [1]. Job postings measure advertised demand, not hires or layoffs, and a preprint has not been through peer review. Still, it points at a tension: the entry level roles that train tomorrow's senior engineers are the ones thinning first.",
+    "For data teams, two lessons follow. First, agent usage telemetry is becoming economic evidence, so token consumption by team, workflow and model belongs in the platform with the same lineage and access control as cost data. Second, if junior seats shrink, the review, testing and data quality checks those people handled do not disappear. Someone has to own them, and observability has to show when nobody does.",
+    "This week, pull your own agent token usage by team for the last quarter and put it next to that team's open and filled roles. Even a rough view tells you where work is shifting and which checks lost their owner."
+  ],
+  "sources": [
+    {
+      "title": "The Rise of Agents and the Labor Market",
+      "publisher": "arXiv",
+      "date": "2026-11-20",
+      "url": "https://arxiv.org/abs/2611.27210"
+    },
+    {
+      "title": "Tool-calling AI agents (not chatbots) predict slower firm hiring growth",
+      "publisher": "wpnews",
+      "date": "2026-11-26",
+      "url": "https://wpnews.pro/news/tool-calling-ai-agents-not-chatbots-predict-slower-firm-hiring-growth"
+    }
+  ]
+}

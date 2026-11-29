@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 28 Nov 2026 18:54:20 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 18:48:17 +0000</lastBuildDate>
+  <item>
+    <title>Study ties agentic AI exposure to 2.11% slower job posting growth</title>
+    <link>https://www.vishalkumarsarvade.com/blog/agentic-ai-exposure-slower-job-posting-growth/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/agentic-ai-exposure-slower-job-posting-growth/</guid>
+    <pubDate>Sun, 29 Nov 2026 18:00:00 +0000</pubDate>
+    <description>A new arXiv paper using OpenRouter token data and 34.8 million Lightcast job postings finds firms more exposed to agentic AI grew postings 2.11% slower over six months, mostly in non-senior roles.</description>
+  </item>
   <item>
     <title>Swiss NCSC: AI agent attacks got in 4 of 5 times, patch within 24h</title>
     <link>https://www.vishalkumarsarvade.com/blog/swiss-ncsc-ai-agent-attacks-24-hour-patching/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/mckinsey-agent-cost-human-oversight-kyc/</guid>
     <pubDate>Wed, 28 Oct 2026 18:00:00 +0000</pubDate>
     <description>McKinsey&#x27;s review of agentic AI in financial-crime work finds tokens are 20 to 25 percent of variable run costs in one banking task, while human oversight is 70 to 75 percent.</description>
-  </item>
-  <item>
-    <title>Arrakis: 76% of AI agents sat idle 60 days with credentials still live</title>
-    <link>https://www.vishalkumarsarvade.com/blog/arrakis-dormant-ai-agents-live-credentials/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/arrakis-dormant-ai-agents-live-credentials/</guid>
-    <pubDate>Tue, 27 Oct 2026 18:00:00 +0000</pubDate>
-    <description>Arrakis Security telemetry from thousands of production agents found 76% had not run in 60 days while their credentials still worked, and 82% carried at least one exposure.</description>
   </item>
 </channel>
 </rss>
