@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 29 Nov 2026 18:48:17 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 18:55:05 +0000</lastBuildDate>
+  <item>
+    <title>Kenya&#x27;s privacy regulator: AI agents need documented human approval</title>
+    <link>https://www.vishalkumarsarvade.com/blog/kenya-odpc-ai-agents-documented-human-approval/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/kenya-odpc-ai-agents-documented-human-approval/</guid>
+    <pubDate>Mon, 30 Nov 2026 18:00:00 +0000</pubDate>
+    <description>Kenya&#x27;s data protection regulator says AI agents should not pay, share personal data or suspend accounts without documented human approval, and sets a 72-hour breach notice.</description>
+  </item>
   <item>
     <title>Study ties agentic AI exposure to 2.11% slower job posting growth</title>
     <link>https://www.vishalkumarsarvade.com/blog/agentic-ai-exposure-slower-job-posting-growth/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/boe-fca-survey-ai-agents-autonomy-monitoring/</guid>
     <pubDate>Sun, 01 Nov 2026 18:00:00 +0000</pubDate>
     <description>The Bank of England and FCA found 80% of fully surveyed UK financial firms have AI agents deployed, but only 2% give them broad autonomy and about half monitor them after launch.</description>
-  </item>
-  <item>
-    <title>McKinsey: oversight was 70 to 75% of a bank agent&#x27;s run costs</title>
-    <link>https://www.vishalkumarsarvade.com/blog/mckinsey-agent-cost-human-oversight-kyc/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/mckinsey-agent-cost-human-oversight-kyc/</guid>
-    <pubDate>Wed, 28 Oct 2026 18:00:00 +0000</pubDate>
-    <description>McKinsey&#x27;s review of agentic AI in financial-crime work finds tokens are 20 to 25 percent of variable run costs in one banking task, while human oversight is 70 to 75 percent.</description>
   </item>
 </channel>
 </rss>

@@ -1,0 +1,31 @@
+{
+  "slug": "kenya-odpc-ai-agents-documented-human-approval",
+  "date": "2026-11-30",
+  "title": "Kenya's privacy regulator: AI agents need documented human approval",
+  "summary": "Kenya's data protection regulator says AI agents should not pay, share personal data or suspend accounts without documented human approval, and sets a 72-hour breach notice.",
+  "tags": [
+    "Regulation",
+    "Governance"
+  ],
+  "body": [
+    "Kenya's Office of the Data Protection Commissioner has issued a Guidance Note on Artificial Intelligence with specific rules for AI agents, its foreword signed by Data Commissioner Immaculate Kassait on November 11, 2026 [1]. An agent should not make a payment, disclose personal data to a third party, suspend or end a service, or change a person's entitlement without documented human approval first [1]. PPC Land reports that accountability stays with the data controller and cannot be passed to the system or its provider [1].",
+    "The note sets six controls for agentic systems: a written scope, human approval for high-impact steps, a working way to pause, interrupt and roll back actions, a tamper-evident log of actions, tools called, data accessed and approvals given, defences against prompt injection, and a named owner [1][2]. i10X News highlights a cross-border rule as well: routing an inference request to a model hosted outside Kenya counts as a transfer of personal data, even when the data only passes through [2]. Breach notices go to the regulator within 72 hours, and a vendor must tell its client within 48 hours [1][2].",
+    "This is guidance from a privacy regulator, not new legislation. Still, it turns the loose phrase \"human in the loop\" into a list of named actions plus a record that proves the approval happened. An approval click in a chat window, with no stored record of who approved what, would fall short.",
+    "Most of these controls land on data teams. The tamper-evident log is an audit table: action, tool, dataset touched, approver and timestamp, written append-only and kept out of reach of the agent's own credentials. The offshore inference rule makes model routing a lineage question, because every call to a hosted model is a data flow with a destination country. Access control also has to separate what an agent can read from what it can send onward, since disclosure to a third party is one of the gated actions.",
+    "This week, pick one agent you run and list every tool it can call. Mark each tool that moves money, shares personal data outside the company or changes an account. Then check whether your logs can show who approved the last ten such actions and which model region served each request."
+  ],
+  "sources": [
+    {
+      "title": "Kenya's privacy regulator says AI agents need human approval before paying",
+      "publisher": "PPC Land",
+      "date": "2026-11-27",
+      "url": "https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/"
+    },
+    {
+      "title": "Kenya AI Guidance: Agents Need Human Sign-Off Before Paying or Sharing Data",
+      "publisher": "i10X News",
+      "date": "2026-11-30",
+      "url": "https://i10x.ai/news/kenya-ai-guidance-agents-human-approval-offshore-inference"
+    }
+  ]
+}
