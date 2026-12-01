@@ -1,0 +1,38 @@
+{
+  "slug": "workday-ai-licensing-30-percent-credit-usage-undisclosed",
+  "date": "2026-12-01",
+  "title": "Workday: 30% of customers now license AI, but credit usage is unknown",
+  "summary": "Workday says about 30% of its customers license at least one AI product, up from 12% a year ago, and AI ARR passed $750 million. It has not disclosed how much of its prepaid Flex Credits customers actually use.",
+  "tags": [
+    "Cost",
+    "Enterprise adoption",
+    "ROI"
+  ],
+  "body": [
+    "Workday reported fiscal third quarter results on November 24, and its AI numbers grew quickly. Executives told analysts that roughly 30% of the customer base now licenses one or more AI products, up from 12% a year earlier, and that AI ARR from its AI SKUs ended the quarter above $750 million [1]. More than 525 customers have licensed Flex Credits, the consumption priced tier for its agents, and more than 250 of them signed in the third quarter alone [1].",
+    "The Futurum Group puts AI ARR growth at more than 130% year over year, up from roughly $600 million at the end of the second quarter [2]. Its analyst Keith Kirkpatrick also points to what is missing: Workday has not disclosed how much of the licensed Flex Credit pool customers actually consume, so AI ARR measures commitment rather than usage [2]. CEO Aneel Bhusri said he still thinks it is early days for the AI consumption model [1], and diginomica reports he expects a clearer picture in the first couple of quarters of next year [3].",
+    "That is the tension. Buying is running ahead of measured use. Futurum survey data show buyers split on how they want to pay for add on AI: 42.3% prefer per user pricing, 36.6% consumption and 21.1% outcome based pricing [2]. A prepaid credit pool that nobody meters can turn into unused spend, and one that runs out mid quarter becomes a budget surprise.",
+    "For data teams, consumption pricing turns agent activity into a billing record. Each credit should trace back to an agent, a workflow, a cost center and an outcome such as a closed request. Usage exports need to land in the warehouse, join to finance and HR reference data, and reconcile against invoices, with the same lineage and data quality checks we apply to any other cost feed.",
+    "This week, pick one consumption priced agent product your company pays for. Ask the vendor for an action level usage export, load it into a table, and compare credits used to date against credits committed, by cost center. If the vendor cannot provide that export, Futurum's advice to negotiate pooled allowances before multi year renewals [2] is a good place to add it to the terms."
+  ],
+  "sources": [
+    {
+      "title": "Workday (WDAY) Q3 2027 Earnings Call Transcript",
+      "publisher": "The Motley Fool",
+      "date": "2026-11-24",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/24/workday-wday-q3-2027-earnings-call-transcript/"
+    },
+    {
+      "title": "Workday Q3 FY 2027 Earnings: AI ARR Tops $750M",
+      "publisher": "The Futurum Group",
+      "date": "2026-11-25",
+      "url": "https://futurumgroup.com/insights/workday-q3-fy-2027-earnings-ai-arr-tops-750m/"
+    },
+    {
+      "title": "AI take-up is ramping up at Workday as core customers adopt at least one such product",
+      "publisher": "diginomica",
+      "date": "2026-11-25",
+      "url": "https://diginomica.com/ai-take-ramping-workday-core-customers-adopt-least-one-such-product"
+    }
+  ]
+}
