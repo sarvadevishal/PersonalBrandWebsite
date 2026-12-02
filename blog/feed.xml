@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 01 Dec 2026 18:56:10 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 18:49:35 +0000</lastBuildDate>
+  <item>
+    <title>BBVA: agent accuracy rose from 54% to 89% once agents got a data map</title>
+    <link>https://www.vishalkumarsarvade.com/blog/aws-context-bbva-agent-accuracy-54-to-89-percent/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/aws-context-bbva-agent-accuracy-54-to-89-percent/</guid>
+    <pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
+    <description>AWS says BBVA&#x27;s loan risk agents answered 54% of questions correctly on raw data and 89% with its new AWS Context graph in early testing. The test details are not public, so treat it as a ceiling.</description>
+  </item>
   <item>
     <title>Workday: 30% of customers now license AI, but credit usage is unknown</title>
     <link>https://www.vishalkumarsarvade.com/blog/workday-ai-licensing-30-percent-credit-usage-undisclosed/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/doordash-ai-agents-several-hundred-orders/</guid>
     <pubDate>Tue, 03 Nov 2026 18:00:00 +0000</pubDate>
     <description>DoorDash CEO Tony Xu said third-party AI agents have placed maybe several hundred orders in total, in a quarter when DoorDash reported 993 million orders, up 28% year over year.</description>
-  </item>
-  <item>
-    <title>HD Hyundai Robotics: agents cut robot fix time from 21.5 to 7.9 days</title>
-    <link>https://www.vishalkumarsarvade.com/blog/hd-hyundai-robotics-agents-robot-fix-time/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/hd-hyundai-robotics-agents-robot-fix-time/</guid>
-    <pubDate>Mon, 02 Nov 2026 18:00:00 +0000</pubDate>
-    <description>HD Hyundai Robotics says AI agents that review robot programs before engineers refine them cut average problem resolution from 21.5 days to 7.9 days since August. The baseline and case count are not public.</description>
   </item>
 </channel>
 </rss>

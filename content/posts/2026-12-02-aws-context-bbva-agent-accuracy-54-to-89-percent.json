@@ -1,0 +1,38 @@
+{
+  "slug": "aws-context-bbva-agent-accuracy-54-to-89-percent",
+  "date": "2026-12-02",
+  "title": "BBVA: agent accuracy rose from 54% to 89% once agents got a data map",
+  "summary": "AWS says BBVA's loan risk agents answered 54% of questions correctly on raw data and 89% with its new AWS Context graph in early testing. The test details are not public, so treat it as a ceiling.",
+  "tags": [
+    "Data readiness",
+    "Case study",
+    "Cost"
+  ],
+  "body": [
+    "AWS made AWS Context generally available on December 1. It builds a graph of how a company's data connects, along with the business terms, rules and policies agents need, and agents query that graph instead of searching isolated sources [1]. The headline customer number comes from BBVA. In early testing on assessing applicant default risk during loan processing, its agents were right on 54% of answers with raw data, 89% with Context, and up to 97% after expert corrections [1]. AWS also says 3M doubled accuracy on its top questions in preview [1].",
+    "The Daily Brief's review of the launch adds the caveats and the bill. None of the published results disclose the question count, who graded the answers, or the model and prompt used, so the author treats them as a ceiling to test against [2]. Graph creation is free for supported AWS data services, but retrieval, search and curation are metered at $0.04 per agent unit, and agent unit budgets are still marked as coming soon [2].",
+    "The tension is that the graph learns from agent usage. When AWS first showed the idea in June, Donald Farmer of TreeHive Strategy said the learning loop \"assumes the agents are getting things right\" [3]. A shared map that absorbs a wrong join or a stale definition spreads that error to every agent reading it. Farmer did call identity aware queries, which tie agent access to existing permissions, the best idea in the announcement [3].",
+    "For data teams, this holds with any vendor. In BBVA's account, the jump came from giving agents context on top of the same raw data. That context is metric definitions, lineage, ownership and access rules, which is work we already own in the catalog and the warehouse. If those definitions are wrong or undocumented, an auto built graph will learn the wrong thing faster. Every change to the graph should go through review, and agent query costs need their own line in cost reporting.",
+    "This week, pick the ten questions your business users ask an agent most often. Write the correct answer and its source table for each, then score your current agent against that set. Without that baseline, a vendor's before and after number tells you nothing about your own data."
+  ],
+  "sources": [
+    {
+      "title": "AWS Context now generally available with free graph creation",
+      "publisher": "Amazon",
+      "date": "2026-12-01",
+      "url": "https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation"
+    },
+    {
+      "title": "Your AWS Context Bill Adds $0.04 per Agent Unit",
+      "publisher": "The Daily Brief",
+      "date": "2026-12-02",
+      "url": "https://www.beri.net/article/aws-context-ga-context-graph-semantic-layer-agents-mcp-pricing-0-04-agent-unit-bbva-snowflake-databricks-preview-pilot-checklist"
+    },
+    {
+      "title": "AWS latest to introduce context layer for agentic AI",
+      "publisher": "TechTarget",
+      "date": "2026-06-17",
+      "url": "https://www.techtarget.com/searchdatamanagement/news/366644853/AWS-latest-to-introduce-context-layer-for-agentic-AI"
+    }
+  ]
+}
