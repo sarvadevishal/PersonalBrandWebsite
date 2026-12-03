@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 02 Dec 2026 18:49:35 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 18:47:31 +0000</lastBuildDate>
+  <item>
+    <title>EY: 99% hit an AI agent issue in a year, 6% have full control chains</title>
+    <link>https://www.vishalkumarsarvade.com/blog/ey-99-percent-agent-issues-6-percent-chain-of-control/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/ey-99-percent-agent-issues-6-percent-chain-of-control/</guid>
+    <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
+    <description>EY surveyed 1,754 leaders: 99% had an AI agent issue or near miss in the past year, 41% let agents approve material decisions, and only 6% monitor, detect and recover across most or all agents.</description>
+  </item>
   <item>
     <title>BBVA: agent accuracy rose from 54% to 89% once agents got a data map</title>
     <link>https://www.vishalkumarsarvade.com/blog/aws-context-bbva-agent-accuracy-54-to-89-percent/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/komodor-agent-fleets-guardrails-spend-visibility/</guid>
     <pubDate>Wed, 04 Nov 2026 18:00:00 +0000</pubDate>
     <description>In a Komodor survey of 1,000+ engineering leaders, nearly 84% run 10 or more operational agents, 53.6% cite safe guardrails as the top challenge and 5.8% cannot say what agents cost.</description>
-  </item>
-  <item>
-    <title>DoorDash: third-party AI agents placed only several hundred orders</title>
-    <link>https://www.vishalkumarsarvade.com/blog/doordash-ai-agents-several-hundred-orders/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/doordash-ai-agents-several-hundred-orders/</guid>
-    <pubDate>Tue, 03 Nov 2026 18:00:00 +0000</pubDate>
-    <description>DoorDash CEO Tony Xu said third-party AI agents have placed maybe several hundred orders in total, in a quarter when DoorDash reported 993 million orders, up 28% year over year.</description>
   </item>
 </channel>
 </rss>

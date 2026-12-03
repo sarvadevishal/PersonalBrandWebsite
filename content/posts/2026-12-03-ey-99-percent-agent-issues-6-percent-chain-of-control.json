@@ -1,0 +1,19 @@
+{
+  "slug": "ey-99-percent-agent-issues-6-percent-chain-of-control",
+  "date": "2026-12-03",
+  "title": "EY: 99% hit an AI agent issue in a year, 6% have full control chains",
+  "summary": "EY surveyed 1,754 leaders: 99% had an AI agent issue or near miss in the past year, 41% let agents approve material decisions, and only 6% monitor, detect and recover across most or all agents.",
+  "tags": ["Governance", "Enterprise adoption", "ROI"],
+  "body": [
+    "EY published its first Trust in Agentic AI survey on December 3, run with Oxford Economics across 1,754 senior business and government leaders at organizations that already use agents [1]. EY found that 41% let agents make or approve material business decisions, and 99% reported at least one agent issue or near miss in the past 12 months that needed intervention [1]. Only 6% have what EY calls an agentic chain of control: monitoring, detection and recovery across most or all agents [1].",
+    "That small group stopped more mistakes. Among organizations that saw an incorrect agent action, 77% of the 6% group stopped every one before it took effect, against 62% of the rest [1]. The group was also more likely to cite time or cost savings, 64% versus 39% [1]. AI Brief's write up stresses two limits EY states itself: the survey did not measure how severe the issues were, and the link between controls and savings is a correlation, not proof of cause [2].",
+    "The tension is between delegation and oversight. EY found 65% can halt an agent or revoke its access immediately and 52% monitor most or all agents live, yet decisions are already being handed over [1]. And while 62% say capable human judgment covers most of their agents, only 23% apply it to every agent [1]. A separate HFS Research and Firstsource study of 101 customer operations leaders found confidence in context access falls from 46% for employees to 16% for agents acting directly [3].",
+    "For data teams, a chain of control is mostly a data problem. Detection needs agent actions logged with the inputs, tables and identities behind them, in a form we can query. Recovery needs lineage to show which downstream records an agent touched, so a bad write can be traced and reversed. HFS also found 53% build agent context from hand written prompts and SOP extracts, and 23% from live transaction and case data [3]. Stale context is a data quality issue we already know how to test.",
+    "This week, pick one agent that writes to a table your team owns. Confirm you can answer three questions from logs alone: what it changed yesterday, under which identity, and how you would undo it."
+  ],
+  "sources": [
+    {"title": "EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth", "publisher": "EY via PR Newswire", "date": "2026-12-03", "url": "https://www.prnewswire.com/news-releases/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth-302957206.html"},
+    {"title": "EY survey: 41% of organisations let AI agents approve material business decisions", "publisher": "AI Brief", "date": "2026-12-03", "url": "https://dailyaibrief.com/news/ey-trust-in-agentic-ai-survey-uDnf0ZL4"},
+    {"title": "AI Agents Are Outpacing Enterprise Knowledge, HFS Research-Firstsource Study Finds", "publisher": "HFS Research and Firstsource via Newswire.ca", "date": "2026-12-03", "url": "https://www.newswire.ca/news-releases/ai-agents-are-outpacing-enterprise-knowledge-hfs-research-firstsource-study-finds-813425270.html"}
+  ]
+}
