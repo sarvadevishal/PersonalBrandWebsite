@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 03 Dec 2026 18:47:31 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 18:53:31 +0000</lastBuildDate>
+  <item>
+    <title>TECHnalysis: 74% run agents in production, 42% see staff cuts ahead</title>
+    <link>https://www.vishalkumarsarvade.com/blog/technalysis-74-percent-agents-production-42-percent-staff-cuts/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/technalysis-74-percent-agents-production-42-percent-staff-cuts/</guid>
+    <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
+    <description>A TECHnalysis Research survey of over 1,000 US IT decision makers found over 74% run agentic AI in production, 42% see possible staff cuts within 24 months, and only 7% run fully autonomous agents.</description>
+  </item>
   <item>
     <title>EY: 99% hit an AI agent issue in a year, 6% have full control chains</title>
     <link>https://www.vishalkumarsarvade.com/blog/ey-99-percent-agent-issues-6-percent-chain-of-control/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/capgemini-multi-agent-ai-financial-firms-orchestration-gap/</guid>
     <pubDate>Thu, 05 Nov 2026 18:00:00 +0000</pubDate>
     <description>In a Capgemini survey of 1,100 financial services executives, 59% are piloting or deploying multi-agent AI, but only 10% have enterprise-wide orchestration and about half cannot consistently show a return.</description>
-  </item>
-  <item>
-    <title>Komodor: nearly 84% run 10+ ops agents, guardrails top challenge</title>
-    <link>https://www.vishalkumarsarvade.com/blog/komodor-agent-fleets-guardrails-spend-visibility/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/komodor-agent-fleets-guardrails-spend-visibility/</guid>
-    <pubDate>Wed, 04 Nov 2026 18:00:00 +0000</pubDate>
-    <description>In a Komodor survey of 1,000+ engineering leaders, nearly 84% run 10 or more operational agents, 53.6% cite safe guardrails as the top challenge and 5.8% cannot say what agents cost.</description>
   </item>
 </channel>
 </rss>

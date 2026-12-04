@@ -1,0 +1,18 @@
+{
+  "slug": "technalysis-74-percent-agents-production-42-percent-staff-cuts",
+  "date": "2026-12-04",
+  "title": "TECHnalysis: 74% run agents in production, 42% see staff cuts ahead",
+  "summary": "A TECHnalysis Research survey of over 1,000 US IT decision makers found over 74% run agentic AI in production, 42% see possible staff cuts within 24 months, and only 7% run fully autonomous agents.",
+  "tags": ["Workforce", "Enterprise adoption", "ROI"],
+  "body": [
+    "TECHnalysis Research surveyed over 1,000 US based IT decision makers at medium and large enterprises across ten industries, and its founder Bob O'Donnell published the results on December 4 [1]. Over 74% of respondents said they have agentic AI in production [1]. Among those, measurable ROI arrived in around seven months on average, and only 7% run fully autonomous agents [1]. Most organizations keep humans in the loop.",
+    "The workforce numbers are the sharper part. AI Matter's write up of the survey reports that 42% of firms think a decrease in staff is possible within 24 months, one firm in five has reduced or stopped new hiring because of agents, and 12% have already cut staff in at least one area [2]. Only 15% expect to add staff as they build new skills [2]. AI Matter also notes these are manager responses, not measured results, and that firms define return differently [2].",
+    "That caveat matters. A seven month payback and a hiring freeze are both claims made before the evidence is in. If the return is defined loosely, headcount decisions get made on a number nobody audited. And the controls lag the plans: of the agent rules the survey asked about, only one, monitoring agent performance and quality, drew support above 40% [2].",
+    "For data teams, this is where we earn our seat. Headcount and ROI claims about agents rest on data we usually own: task volumes, hours, error rates, and the before and after baseline. If that baseline is not captured in a governed table with clear lineage, the seven month figure cannot be checked. Monitoring agent quality also needs the same plumbing we build for pipelines: logged inputs and outputs, data quality tests on what agents write, and cost tracked per workflow.",
+    "This week, pick one agent workflow your company counts toward AI savings. Write down the metric used to claim the saving, find the table it comes from, and confirm a pre agent baseline exists. If it does not, start capturing one now."
+  ],
+  "sources": [
+    {"title": "Agentic AI Is Getting Real, And So Are Its Consequences", "publisher": "Seeking Alpha", "date": "2026-12-04", "url": "https://seekingalpha.com/article/4974848-agentic-ai-getting-real-so-are-its-consequences"},
+    {"title": "In a US survey, 42% of firms see possible staff cuts from AI", "publisher": "AI Matter", "date": "2026-12-04", "url": "https://aimatter.in/2026/12/04/in-a-us-survey-42-of-firms-see-possible/"}
+  ]
+}
