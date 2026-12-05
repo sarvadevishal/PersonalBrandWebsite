@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 04 Dec 2026 18:53:31 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 18:47:41 +0000</lastBuildDate>
+  <item>
+    <title>NY DFS asks 26 questions on how AI agents prove consumer consent</title>
+    <link>https://www.vishalkumarsarvade.com/blog/nydfs-rfi-26-questions-agent-authorization-audit/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/nydfs-rfi-26-questions-agent-authorization-audit/</guid>
+    <pubDate>Sat, 05 Dec 2026 18:00:00 +0000</pubDate>
+    <description>New York&#x27;s Department of Financial Services issued a 26 question request for information on consumer-facing AI agents, asking how firms tell agent actions from human ones and record authorization. Responses are due February 16, 2027.</description>
+  </item>
   <item>
     <title>TECHnalysis: 74% run agents in production, 42% see staff cuts ahead</title>
     <link>https://www.vishalkumarsarvade.com/blog/technalysis-74-percent-agents-production-42-percent-staff-cuts/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/nist-ir-8621-ai-agent-incident-response-gaps/</guid>
     <pubDate>Fri, 06 Nov 2026 18:00:00 +0000</pubDate>
     <description>NIST published IR 8621 on November 2, summarizing a workshop of more than 400 participants, and plans to update SP 800-61 and form a task group on agent monitoring and containment.</description>
-  </item>
-  <item>
-    <title>Capgemini: 59% of finance firms try multi-agent AI, 10% orchestrate it</title>
-    <link>https://www.vishalkumarsarvade.com/blog/capgemini-multi-agent-ai-financial-firms-orchestration-gap/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/capgemini-multi-agent-ai-financial-firms-orchestration-gap/</guid>
-    <pubDate>Thu, 05 Nov 2026 18:00:00 +0000</pubDate>
-    <description>In a Capgemini survey of 1,100 financial services executives, 59% are piloting or deploying multi-agent AI, but only 10% have enterprise-wide orchestration and about half cannot consistently show a return.</description>
   </item>
 </channel>
 </rss>

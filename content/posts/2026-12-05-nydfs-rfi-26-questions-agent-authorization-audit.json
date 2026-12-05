@@ -1,0 +1,19 @@
+{
+  "slug": "nydfs-rfi-26-questions-agent-authorization-audit",
+  "date": "2026-12-05",
+  "title": "NY DFS asks 26 questions on how AI agents prove consumer consent",
+  "summary": "New York's Department of Financial Services issued a 26 question request for information on consumer-facing AI agents, asking how firms tell agent actions from human ones and record authorization. Responses are due February 16, 2027.",
+  "tags": ["Regulation", "Governance"],
+  "body": [
+    "On December 3 the New York State Department of Financial Services issued a request for information on consumer-facing agentic AI, addressed to regulated entities and other interested parties [1]. The letter poses 26 numbered questions, and responses are due February 16, 2027 [1]. Eleven of them sit under agent actions and controls. DFS asks whether actions taken by a person can be distinguished from actions taken by an agent, how the reasoning behind an agent's action is documented, and how a consumer's authorization is recorded and kept as evidence of permission [1].",
+    "Acting Superintendent Kaitlin Asrow said agentic AI \"is changing how consumers interact with financial institutions\" [2]. DFS says it has already seen consumers use agents to compare prices, manage purchases and subscriptions, and handle their finances, while institutions use them for personalized advice, automated banking and insurance functions, and customer service [2]. GRC Report points out that DFS has announced no new requirements, and that the responses will inform future policy [3].",
+    "The tension is in who holds the evidence. GRC Report notes that institutions may face third-party agents acting for customers, systems they did not build or deploy [3]. DFS asks who in the \"agentic stack\" can capture authorization records and what controls stop unauthorized changes to them [1]. A bank can answer that for its own agents. For an agent a customer brings in, the record may not exist on the bank's side at all.",
+    "For data teams, these questions read like a logging spec. Separating agent actions from human ones needs an actor type on every event, not a shared service account. Documenting reasoning means storing inputs, retrieved data and tool calls with lineage back to source tables. Authorization evidence needs an append-only store with access control and retention rules. Question 10, on whether consumer prompts are reused for model training or pricing, is a data use question that sits squarely with us [1].",
+    "This week, take one workflow where an agent writes to a customer record or starts a transaction. Query its event log and check whether you can tell, row by row, that an agent acted and which consent record allowed it. If you cannot, add an actor type field before anything else."
+  ],
+  "sources": [
+    {"title": "Industry Letter, December 3, 2026: Request for Information Regarding Consumer-Facing Agentic AI", "publisher": "New York State Department of Financial Services", "date": "2026-12-03", "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI"},
+    {"title": "DFS Acting Superintendent Asrow Seeks Information on the Use and Oversight of Agentic AI in Financial Services", "publisher": "New York State Department of Financial Services", "date": "2026-12-03", "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261203"},
+    {"title": "New York Financial Regulator Examines Use of Agentic AI in Consumer Financial Services", "publisher": "GRC Report", "date": "2026-12-04", "url": "https://www.grcreport.com/post/new-york-financial-regulator-examines-use-of-agentic-ai-in-consumer-financial-services"}
+  ]
+}
