@@ -1,0 +1,37 @@
+{
+  "slug": "rbi-model-risk-rules-agent-least-privilege-traceability",
+  "date": "2026-12-06",
+  "title": "RBI's final model risk rules require AI agents to be traceable",
+  "summary": "The Reserve Bank of India's final model risk guidance, issued December 3, tells lenders to give AI agents least-privilege access, end-to-end traceability, action limits and periodic access reviews.",
+  "tags": [
+    "Regulation",
+    "Security"
+  ],
+  "body": [
+    "On December 3 the Reserve Bank of India issued its final Guidance on Regulatory Principles for Model Risk Management, 2026, MediaNama reports [1]. It applies to commercial, small finance, payments and co-operative banks, NBFCs and credit information companies, among others [1]. For models that can invoke tools, systems or data, or start actions through them, lenders must define the scope of use, limit what actions the model can take, set controls for actions that need human authorisation, apply least-privilege access, keep end-to-end traceability of the model's actions and run periodic access reviews [1]. They must also test override, suspension and deactivation mechanisms [1].",
+    "The final text follows a June 2026 draft and public consultation, according to TheOutpost's summary of Reuters and other reporting [2]. Lenders now have to classify their AI, from machine learning to generative and agentic systems, and match controls to each category's risk [2]. Pivot News, citing Mint, reports that a proposed fixed 10-year record retention rule was dropped in favour of policies each entity sets, and that RBI prescribed no implementation timeline [3].",
+    "The tension is that RBI sets the outcome but not the method. It calls the framework \"in the nature of Guidance\" and declined to prescribe uniform standards for validation, contracts or kill switches [3]. Buying an agent does not move the risk either: an entity relying on a third party model \"remains accountable for its outcomes\" [3], and where vendors withhold internal details, lenders must validate independently, for example through benchmark testing [2].",
+    "For data teams, most of this lands in the warehouse. Least privilege and periodic access reviews mean each agent needs its own role, scoped to the schemas it reads, and reviewed on the same schedule as human accounts. End-to-end traceability means joining an agent's tool calls to query history and to lineage on every table it touched. Testing deactivation means knowing which credentials to revoke and which downstream jobs depend on the agent's writes. With retention left to each entity [3], we own the policy for how long agent logs are kept.",
+    "This week, list every role or service account an agent uses in your data platform. For each one, compare its granted privileges with the objects it has actually queried, and revoke whatever it has never used."
+  ],
+  "sources": [
+    {
+      "title": "RBI issues final model risk management guidelines, with specific safeguards for agentic AI",
+      "publisher": "MediaNama",
+      "date": "2026-12-04",
+      "url": "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/"
+    },
+    {
+      "title": "India finalises AI risk rules for banks, easing some demands and tightening others",
+      "publisher": "TheOutpost.ai",
+      "date": "2026-12-03",
+      "url": "https://theoutpost.ai/news-story/india-finalises-ai-rules-for-banks-easing-the-load-on-foreign-lenders-34557/"
+    },
+    {
+      "title": "RBI holds bank boards accountable for AI model risks in looser final rules",
+      "publisher": "Pivot News",
+      "date": "2026-12-04",
+      "url": "https://pivotnews.ai/finance/rbi-holds-bank-boards-accountable-for-ai-model-risks-in"
+    }
+  ]
+}

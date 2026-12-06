@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 05 Dec 2026 18:47:41 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 18:54:34 +0000</lastBuildDate>
+  <item>
+    <title>RBI&#x27;s final model risk rules require AI agents to be traceable</title>
+    <link>https://www.vishalkumarsarvade.com/blog/rbi-model-risk-rules-agent-least-privilege-traceability/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/rbi-model-risk-rules-agent-least-privilege-traceability/</guid>
+    <pubDate>Sun, 06 Dec 2026 18:00:00 +0000</pubDate>
+    <description>The Reserve Bank of India&#x27;s final model risk guidance, issued December 3, tells lenders to give AI agents least-privilege access, end-to-end traceability, action limits and periodic access reviews.</description>
+  </item>
   <item>
     <title>NY DFS asks 26 questions on how AI agents prove consumer consent</title>
     <link>https://www.vishalkumarsarvade.com/blog/nydfs-rfi-26-questions-agent-authorization-audit/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/okta-agent-identity-scoped-credentials-gap/</guid>
     <pubDate>Sat, 07 Nov 2026 18:00:00 +0000</pubDate>
     <description>Okta&#x27;s 2026 Customer Identity Trends Report finds only 22.4% of organizations building agents give each one a unique identity with scoped, time-limited credentials, while 80% say AI work runs behind schedule.</description>
-  </item>
-  <item>
-    <title>NIST IR 8621: incident response playbooks are not ready for AI agents</title>
-    <link>https://www.vishalkumarsarvade.com/blog/nist-ir-8621-ai-agent-incident-response-gaps/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/nist-ir-8621-ai-agent-incident-response-gaps/</guid>
-    <pubDate>Fri, 06 Nov 2026 18:00:00 +0000</pubDate>
-    <description>NIST published IR 8621 on November 2, summarizing a workshop of more than 400 participants, and plans to update SP 800-61 and form a task group on agent monitoring and containment.</description>
   </item>
 </channel>
 </rss>
