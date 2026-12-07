@@ -1,0 +1,38 @@
+{
+  "slug": "salesforce-agent-registration-per-action-pricing",
+  "date": "2026-12-07",
+  "title": "Salesforce makes AI agents register, prices actions at $0.01 to $0.10",
+  "summary": "From December 8, Salesforce requires any software acting as an agent to register and identify itself. Enterprise agent actions cost $0.01, or $0.10 when they trigger a Flow or Apex.",
+  "tags": [
+    "Cost",
+    "Governance",
+    "Standards"
+  ],
+  "body": [
+    "Salesforce said on December 2 that any software acting as an agent must register and identify itself as an agent on every request [1]. Personal agent registration goes generally available on December 8, and users have until March 8, 2027 to register personal agents they already use [1]. Enterprise and partner agents, targeted for February 2027, are metered from the first action: a standard action, one create, read, update or delete on a single object, costs $0.01, and an advanced action that spans objects or triggers a Flow or Apex, including record-triggered automation, costs $0.10 [1].",
+    "TechRepublic reports that admins can set permissions for each registered agent and tell its actions apart from an employee's, and that a personal agent's permissions cannot exceed those of the employee it represents [2]. Personal agents draw on a pooled monthly allowance, 500 actions per licensed Enterprise or Unlimited user, and Salesforce says the typical user among its top 1,000 MCP beta customers takes fewer than 200 actions a month [1]. Metering starts only after at least 30 days of written notice [1].",
+    "The tension sits in the tenfold gap. Tech Times works the rates out to $10,000 per million standard actions and $100,000 per million advanced ones [3]. Whether a simple record update counts as standard or advanced depends on automation the customer already built, so the price of an agent is partly set by years of old triggers.",
+    "For data teams, this is a lineage and cost problem at once. Once agents carry their own identity, every write can be traced to a specific agent instead of a shared integration user, and that attribution should flow into the audit tables and change data capture feeds we load into the warehouse. Record-triggered Flows and Apex also become a cost driver, so the automation inventory deserves the same review we give expensive queries. Agent action logs belong next to warehouse query history, so one dashboard shows who touched what and what it cost.",
+    "This week, list the Salesforce objects your integrations write to and mark which ones fire record-triggered Flows or Apex. Every write an agent makes to those objects would count as an advanced action."
+  ],
+  "sources": [
+    {
+      "title": "How Agents Will Work with Salesforce, and What It Will Cost",
+      "publisher": "Salesforce",
+      "date": "2026-12-02",
+      "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+    },
+    {
+      "title": "Salesforce Plans Dec. 8 Rollout for AI Agent Registration",
+      "publisher": "TechRepublic",
+      "date": "2026-12-04",
+      "url": "https://www.techrepublic.com/article/news-salesforce-personal-ai-agent-registration/"
+    },
+    {
+      "title": "Salesforce AI Agent Pricing: Advanced Actions Cost 10x Standard as Shares Sink After Hours",
+      "publisher": "Tech Times",
+      "date": "2026-12-03",
+      "url": "https://www.techtimes.com/articles/332107/20261203/salesforce-ai-agent-pricing-advanced-actions-cost-10x-standard-shares-sink-after-hours.htm"
+    }
+  ]
+}

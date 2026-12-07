@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 06 Dec 2026 18:54:34 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 18:48:13 +0000</lastBuildDate>
+  <item>
+    <title>Salesforce makes AI agents register, prices actions at $0.01 to $0.10</title>
+    <link>https://www.vishalkumarsarvade.com/blog/salesforce-agent-registration-per-action-pricing/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/salesforce-agent-registration-per-action-pricing/</guid>
+    <pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
+    <description>From December 8, Salesforce requires any software acting as an agent to register and identify itself. Enterprise agent actions cost $0.01, or $0.10 when they trigger a Flow or Apex.</description>
+  </item>
   <item>
     <title>RBI&#x27;s final model risk rules require AI agents to be traceable</title>
     <link>https://www.vishalkumarsarvade.com/blog/rbi-model-risk-rules-agent-least-privilege-traceability/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/occ-bulletin-2026-54-ai-agent-risk-tiers/</guid>
     <pubDate>Sun, 08 Nov 2026 18:00:00 +0000</pubDate>
     <description>The OCC&#x27;s Bulletin 2026-54 gives examiners 16 components in six pillars and four illustrative risk tiers for bank AI. An autonomous payment agent sits in the top tier however well it tests.</description>
-  </item>
-  <item>
-    <title>Okta: 22.4% of agent builders give each agent its own scoped identity</title>
-    <link>https://www.vishalkumarsarvade.com/blog/okta-agent-identity-scoped-credentials-gap/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/okta-agent-identity-scoped-credentials-gap/</guid>
-    <pubDate>Sat, 07 Nov 2026 18:00:00 +0000</pubDate>
-    <description>Okta&#x27;s 2026 Customer Identity Trends Report finds only 22.4% of organizations building agents give each one a unique identity with scoped, time-limited credentials, while 80% say AI work runs behind schedule.</description>
   </item>
 </channel>
 </rss>
