@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 07 Dec 2026 18:48:13 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 18:47:55 +0000</lastBuildDate>
+  <item>
+    <title>NewCore: only 35% name an owner for every AI agent they run</title>
+    <link>https://www.vishalkumarsarvade.com/blog/newcore-rsa-ai-agent-owners-one-action-revocation/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/newcore-rsa-ai-agent-owners-one-action-revocation/</guid>
+    <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
+    <description>In a NewCore study of 214 security leaders, only 35% name an accountable owner for every AI agent. Those that do are nearly three times as likely to revoke an agent&#x27;s access in one action.</description>
+  </item>
   <item>
     <title>Salesforce makes AI agents register, prices actions at $0.01 to $0.10</title>
     <link>https://www.vishalkumarsarvade.com/blog/salesforce-agent-registration-per-action-pricing/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/apiiro-claude-code-settings-files-leaked-secrets/</guid>
     <pubDate>Mon, 09 Nov 2026 18:00:00 +0000</pubDate>
     <description>Apiiro found 1,122 public copies of Claude Code&#x27;s settings.local.json holding at least one secret, 1,379 in all, saved when developers approved commands with &quot;don&#x27;t ask again&quot;.</description>
-  </item>
-  <item>
-    <title>OCC Bulletin 2026-54 tiers bank AI agents by consequence, not skill</title>
-    <link>https://www.vishalkumarsarvade.com/blog/occ-bulletin-2026-54-ai-agent-risk-tiers/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/occ-bulletin-2026-54-ai-agent-risk-tiers/</guid>
-    <pubDate>Sun, 08 Nov 2026 18:00:00 +0000</pubDate>
-    <description>The OCC&#x27;s Bulletin 2026-54 gives examiners 16 components in six pillars and four illustrative risk tiers for bank AI. An autonomous payment agent sits in the top tier however well it tests.</description>
   </item>
 </channel>
 </rss>

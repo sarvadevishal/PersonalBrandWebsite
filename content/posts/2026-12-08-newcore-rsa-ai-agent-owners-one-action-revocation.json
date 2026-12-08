@@ -1,0 +1,37 @@
+{
+  "slug": "newcore-rsa-ai-agent-owners-one-action-revocation",
+  "date": "2026-12-08",
+  "title": "NewCore: only 35% name an owner for every AI agent they run",
+  "summary": "In a NewCore study of 214 security leaders, only 35% name an accountable owner for every AI agent. Those that do are nearly three times as likely to revoke an agent's access in one action.",
+  "tags": [
+    "Governance",
+    "Security"
+  ],
+  "body": [
+    "NewCore, an agentic identity company, published a study on December 8 based on 214 interviews with security, identity and AI leaders at North American organizations with 500 or more employees [1]. Only 35% name an accountable owner for every agent, and those that do are nearly three times as likely to revoke an agent's access in one action, 59% against 22% [1]. Confidence runs ahead of control: 61% say they could produce a full inventory of their agents, yet 60% of that confident group found an agent security had not approved in the past year [1].",
+    "RSA's 2027 ID IQ Report, released a day earlier, points the same way at larger scale. In its survey of 2,551 leaders at organizations with at least 2,500 employees, only 21.4% can fully revoke a compromised agent in under an hour, and 40.7% say an agent has caused a security incident [2]. Wisevoter, summarizing the report, notes that only 33% have more than half of their agents tied to an identifiable human owner [3].",
+    "The tension is between how fast agents arrive and how slowly accountability follows them. NewCore found that 92% believe they could shut down an agent, but 57% would need separate steps across several systems to do it [1]. An agent without a named owner has no one to make that call quickly, which is the gap behind both reports.",
+    "For data teams, ownership is a lineage question we already know how to ask. Every agent identity that reads or writes warehouse data should map to a person in the same catalog where we record dataset owners. NewCore reports that 61% have agents authenticate as the person they act for [1], which blurs query history and audit logs. Separate service identities per agent, with grants we can revoke from one place, make access reviews and cost attribution possible.",
+    "This week, pull the distinct principals from your warehouse query history for the last 30 days, flag the ones that belong to agents or automations, and write a named owner next to each. Any row left blank is your first revocation risk."
+  ],
+  "sources": [
+    {
+      "title": "NewCore Study: Enterprise Confidence in AI Agent Control Is Outrunning Reality",
+      "publisher": "NewCore via Cision PR Newswire",
+      "date": "2026-12-08",
+      "url": "https://www.newswire.ca/news-releases/newcore-study-enterprise-confidence-in-ai-agent-control-is-outrunning-reality-820807918.html"
+    },
+    {
+      "title": "Autonomy Without Accountability: The 2027 RSA ID IQ Report",
+      "publisher": "RSA",
+      "date": "2026-12-07",
+      "url": "https://www.rsa.com/resources/reports/id-iq/"
+    },
+    {
+      "title": "RSA Report Finds Slow AI Agent Revocation Risks",
+      "publisher": "Wisevoter",
+      "date": "2026-12-07",
+      "url": "https://wisevoter.com/world/2026/12/07/rsa-report-ai-agent-security-risks"
+    }
+  ]
+}
