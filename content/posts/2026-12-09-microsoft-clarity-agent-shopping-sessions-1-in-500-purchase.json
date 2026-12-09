@@ -1,0 +1,31 @@
+{
+  "slug": "microsoft-clarity-agent-shopping-sessions-1-in-500-purchase",
+  "date": "2026-12-09",
+  "title": "Clarity: 1 in 500 AI agent shopping sessions ended in a purchase",
+  "summary": "Microsoft Clarity tracked AI agent sessions on 979 commerce projects over Black Friday week. About 1 in 500 included a detected purchase, while agent traffic grew faster than human traffic.",
+  "tags": [
+    "Enterprise adoption",
+    "Data readiness"
+  ],
+  "body": [
+    "Microsoft Clarity published an analysis on December 3 of AI agent traffic across 979 commerce projects and 1,047 domains, from November 18 through Cyber Monday on November 30 [1]. It counted 10,251 agent sessions with a detected purchase, about 1 in 500 [1]. Meta's Muse led on volume with 3,041,945 sessions and a 0.20% purchase rate, and OpenAI followed with 1,915,904 sessions at 0.17% [1]. Agent sessions rose 23% during Thanksgiving week against the November 18 to 23 daily average, while human sessions rose 16% [1].",
+    "PPC Land's review of the data adds context and caveats [2]. It cites DataDome, which measured AI agent traffic up 47% on Black Friday against a pre-sale baseline, compared with 28% for human traffic [2]. PPC Land also notes that Clarity does not explain how it detects agent sessions, that the cohort is the shops with the most agent traffic, and that Microsoft reports the 0.90% purchase rate of its own Copilot through its own analytics product [2].",
+    "The tension is that agents are showing up on retail sites faster than they are buying. Microsoft itself warns that a detected purchase does not necessarily mean an agent completed the transaction alone, because sessions may include human handoffs [1]. The traffic is measurable. The evidence that agents close sales is thin, and it rests on detection rules outsiders cannot inspect.",
+    "For data teams, this is a classification problem in the clickstream before it is a commerce problem. If agent sessions land in the same tables as human ones, conversion, funnel and attribution metrics shift without anyone changing a definition. We should tag each session with a traffic class (human, known agent, unknown automation) at ingestion, keep the detection rule and its version as lineage, and report conversion per class. A purchase that starts with an agent and finishes with a person needs a handoff flag, or attribution will credit the wrong channel.",
+    "This week, take last month's sessions from your web analytics tables, count how many your tools flag as a known AI agent, and compare their conversion rate with human sessions. If you cannot separate the two, that is the first fix."
+  ],
+  "sources": [
+    {
+      "title": "What AI Agents Did on Black Friday and Cyber Monday 2026",
+      "publisher": "Microsoft Clarity",
+      "date": "2026-12-03",
+      "url": "https://clarity.microsoft.com/blog/ai-agents-black-friday-cyber-monday/"
+    },
+    {
+      "title": "Black Friday AI agents: 1 in 500 sessions included a purchase, Clarity finds",
+      "publisher": "PPC Land",
+      "date": "2026-12-04",
+      "url": "https://ppc.land/black-friday-ai-agents-1-in-500-sessions-included-a-purchase-clarity-finds/"
+    }
+  ]
+}
