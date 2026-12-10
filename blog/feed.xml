@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 09 Dec 2026 18:47:54 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 18:47:32 +0000</lastBuildDate>
+  <item>
+    <title>Klique: 87% of tech leaders can&#x27;t say what AI agents cost last month</title>
+    <link>https://www.vishalkumarsarvade.com/blog/klique-87-percent-cant-report-agent-cost-last-month/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/klique-87-percent-cant-report-agent-cost-last-month/</guid>
+    <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    <description>Klique surveyed 603 technology leaders already running agentic AI. 87% could not report last month&#x27;s agent usage and cost from a single system, and only 14% have a view finance accepts without reconciliation.</description>
+  </item>
   <item>
     <title>Clarity: 1 in 500 AI agent shopping sessions ended in a purchase</title>
     <link>https://www.vishalkumarsarvade.com/blog/microsoft-clarity-agent-shopping-sessions-1-in-500-purchase/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/tcs-ai-productivity-gains-agent-autonomy-gap/</guid>
     <pubDate>Wed, 11 Nov 2026 18:00:00 +0000</pubDate>
     <description>A TCS survey of 1,333 leaders found 84% rank productivity as AI&#x27;s top benefit, yet only 10% let agents make decisions without human approval across functions.</description>
-  </item>
-  <item>
-    <title>Gravitee: only 6% can revoke a rogue AI agent&#x27;s access within an hour</title>
-    <link>https://www.vishalkumarsarvade.com/blog/gravitee-ai-agent-accountability-revoke-within-hour/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/gravitee-ai-agent-accountability-revoke-within-hour/</guid>
-    <pubDate>Tue, 10 Nov 2026 18:00:00 +0000</pubDate>
-    <description>Gravitee&#x27;s survey of 900 US and UK technology leaders found 52% had an agent related incident in the past year, yet only 6% can revoke a rogue agent&#x27;s access within an hour.</description>
   </item>
 </channel>
 </rss>

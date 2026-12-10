@@ -1,0 +1,38 @@
+{
+  "slug": "klique-87-percent-cant-report-agent-cost-last-month",
+  "date": "2026-12-10",
+  "title": "Klique: 87% of tech leaders can't say what AI agents cost last month",
+  "summary": "Klique surveyed 603 technology leaders already running agentic AI. 87% could not report last month's agent usage and cost from a single system, and only 14% have a view finance accepts without reconciliation.",
+  "tags": [
+    "Cost",
+    "ROI",
+    "Governance"
+  ],
+  "body": [
+    "Klique, formerly ClearML, released a survey on December 10 of 603 CIOs, CTOs and senior technology leaders at companies with more than 2,000 employees, all already running agentic AI [1]. 87% could not answer immediately, from a single system, what their AI agents consumed and cost last month [1]. 47% would need a week or longer to produce that report, and 30% can fully tie AI spend to teams or projects [1]. Klique also found that 61% say their usage metrics are fully in place, yet only 14% have a view finance would accept without reconciliation [1].",
+    "Bain's survey of 150 CFOs and finance leaders at companies above $1 billion in revenue points the same way from the finance side [2]. Bain found 77% had hit unexpected or unbudgeted agentic AI costs, 10% capture nearly all of that spending in formal cost reporting, and 13% have fully implemented real time cost tracking by team or agent [2].",
+    "The tension is that the pressure to prove value is arriving before the numbers exist. Klique reports that 77% of respondents are asked to prove AI results at most planning cycles or at every board meeting [1]. Cost attribution also depends on knowing which agent did the work, and that is weak too: Klique found 87% run at least some agents on shared or inherited credentials [1], and a Sapio Research survey reported by Help Net Security found roughly one in five organizations gives each agent its own identity [3].",
+    "For data teams, agent cost is a metering and lineage problem. Token, compute and API charges arrive in separate billing exports. If agents share service accounts, no join will split the bill by agent, team or workflow. We should require an agent identifier and an owning cost center on every call log, land vendor billing exports in the warehouse daily, and model cost per completed task, not cost per month. Bain found 75% of companies that measure unit economics report returns meeting or exceeding expectations, against 45% of those that do not, an association rather than proof [2].",
+    "This week, pick one production agent and try to produce last month's cost for it from your own data. Note each manual step and shared credential that blocks it. That list is your attribution backlog."
+  ],
+  "sources": [
+    {
+      "title": "Blank Checks for AI Agents: 87% of Enterprise Tech Leaders Can't Tell the CFO What AI Agents Cost Today, Klique Survey Finds",
+      "publisher": "Klique via ACCESS Newswire (FinancialContent)",
+      "date": "2026-12-10",
+      "url": "https://www.financialcontent.com/article/accwirecq-2026-12-10-blank-checks-for-ai-agents-87-of-enterprise-tech-leaders-cant-tell-the-cfo-what-ai-agents-cost-today-klique-survey-finds"
+    },
+    {
+      "title": "AI Agents Are Spending. Are CFOs in Control?",
+      "publisher": "Bain & Company",
+      "date": "2026-11-23",
+      "url": "https://www.bain.com/insights/ai-agents-are-spending-are-cfos-in-control/"
+    },
+    {
+      "title": "Just 7% of organizations using AI agents can track, stop and identify them",
+      "publisher": "Help Net Security",
+      "date": "2026-12-10",
+      "url": "https://www.helpnetsecurity.com/2026/12/10/ai-agent-oversight-issues/"
+    }
+  ]
+}
