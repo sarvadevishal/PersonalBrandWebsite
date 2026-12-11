@@ -1,0 +1,31 @@
+{
+  "slug": "hpe-93-percent-confident-38-percent-ai-incident-procedures",
+  "date": "2026-12-11",
+  "title": "HPE: 93% trust their AI recovery, only 38% have incident procedures",
+  "summary": "HPE surveyed 2,450 IT leaders. 82% are piloting or deploying agentic AI and 93% are confident they can recover from unintended AI behavior, yet only 38% have incident-response procedures in place.",
+  "tags": [
+    "Governance",
+    "Enterprise adoption"
+  ],
+  "body": [
+    "HPE published new AI research on December 9, based on a Sapio Research survey of 2,450 senior IT decision makers at organizations with more than 200 employees in North America, Europe and APAC, fielded in September [1]. 82% are piloting or deploying agentic AI, up from 48% who were exploring agentic use cases a year earlier [1]. Only 21% let agents take autonomous actions in production workflows, and 10% allow fully autonomous decisions in select workflows [1].",
+    "The sharpest gap is between confidence and preparation. HPE found 93% are confident they can detect, respond to and recover from unintended AI behavior, and 80% report sufficient visibility and control, yet only 38% have incident-response procedures in place [1]. TechFinitive, which notes this is HPE's third annual study, reports the same figures [2]. The economics show a similar split: 60% report measurable business value from AI, but HPE says only 20% have end-to-end visibility into how cost, usage and value relate [1].",
+    "Confidence without a written procedure usually means the plan lives in a few people's heads. That works while agents mostly suggest and humans act. It stops working as more of the 82% move agents from pilots toward the autonomous actions that only 21% allow today [1]. HPE also found just 6% report shared accountability for AI outcomes across business and technology [1], so when an agent does something wrong, it may not be clear who owns the response.",
+    "For data teams, an agent incident is often a data incident: a bad write, a wrong join feeding a decision, or a credential reaching a table it should not. Recovery depends on what we already run for pipelines. We need lineage that shows which tables an agent touched, write logs that tie each change to an agent identity, and the ability to restore a table to a point in time. Without those, fast detection and recovery are hard.",
+    "This week, pick one agent with write access to your platform and run a tabletop: it wrote bad rows to a production table an hour ago. Time how long it takes to find the affected rows, revoke its access and restore the table. Write down each step as the first draft of your procedure."
+  ],
+  "sources": [
+    {
+      "title": "HPE research highlights agentic AI deployment is moving faster than enterprise readiness",
+      "publisher": "Hewlett Packard Enterprise",
+      "date": "2026-12-09",
+      "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-research-highlights-agentic-ai-deployment-is-moving-faster-than-enterprise-readiness.html"
+    },
+    {
+      "title": "HPE research finds agentic AI adoption outpacing enterprise readiness",
+      "publisher": "TechFinitive",
+      "date": "2026-12-11",
+      "url": "https://www.techfinitive.com/hpe-research-finds-agentic-ai-adoption-outpacing-enterprise-readiness/"
+    }
+  ]
+}
