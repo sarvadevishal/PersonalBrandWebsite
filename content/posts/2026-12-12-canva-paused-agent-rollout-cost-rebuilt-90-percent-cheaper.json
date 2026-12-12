@@ -1,0 +1,37 @@
+{
+  "slug": "canva-paused-agent-rollout-cost-rebuilt-90-percent-cheaper",
+  "date": "2026-12-12",
+  "title": "Canva paused its AI agent rollout on cost, rebuilt it 90% cheaper",
+  "summary": "Canva says usage of Canva AI 2.0 tripled almost overnight and the cost was too high to scale, so it paused the rollout and spent eight months rebuilding. The new agent, Cora, is more than 90% cheaper to deliver.",
+  "tags": [
+    "Cost",
+    "Case study"
+  ],
+  "body": [
+    "Canva announced Cora on December 8, a single AI agent that replaces the more than a dozen specialised agents behind its earlier AI product [1]. The backstory is the useful part. Canva says usage of Canva AI 2.0 tripled almost overnight after its April launch, the cost of delivering it was too high to scale, and the company paused the rollout and spent eight months rebuilding [1]. Canva says the new experience is more than 90% cheaper to deliver [1].",
+    "Coverage from the launch fills in why the bill grew. Co-founder Mel Perkins told TechRadar the cost was growing rapidly and quality was not where it needed to be, and TechRadar reports the rebuilt agentic experience cut cost per task by 95% [2]. COO Cliff Obrecht told Fortune, as reported by The Next Web, that the company did not grasp how much people would use the product, particularly free users [3]. Scale matters here: Canva says more than 80 million people use Canva AI and monthly AI credit use has more than tripled this year to about one billion [1].",
+    "The tension is that adoption was the problem. A launch that succeeds on usage can fail on unit cost when each request fans out across many agents and model calls. Canva's answer was architectural: one agent in place of more than a dozen [1]. The savings figures come from Canva and have not been independently tested, so treat the 90% as a direction rather than a benchmark [1].",
+    "For data teams, this is a metering problem before it is a model problem. We need cost per task, not cost per month, broken down by user segment, agent and model call. That means logging each agent step with a task ID, token counts and the model used, then joining it to user tier in the warehouse. Without that lineage, nobody can see that free users drive the bill until finance does.",
+    "This week, take one agent workflow and compute cost per completed task from your logs, split by user tier. Then multiply current volume by three and check whether the budget still holds."
+  ],
+  "sources": [
+    {
+      "title": "Canva Unveils Cora: A Breakthrough in Creative AI",
+      "publisher": "Canva via Business Wire (Morningstar)",
+      "date": "2026-12-08",
+      "url": "https://www.morningstar.com/news/business-wire/20261208256233/canva-unveils-cora-a-breakthrough-in-creative-ai"
+    },
+    {
+      "title": "We had our biggest launch ever and we thought we totally crushed it: why Canva rolled back AI 2.0, and why Cora is better than ever",
+      "publisher": "TechRadar",
+      "date": "2026-12-10",
+      "url": "https://techradar.com/pro/we-had-our-biggest-launch-ever-and-we-thought-we-totally-crushed-it-this-is-why-canva-rolled-back-ai-2-0-and-why-cora-is-better-than-ever"
+    },
+    {
+      "title": "Canva launches Cora, a single AI agent, after pausing its last AI rollout",
+      "publisher": "The Next Web",
+      "date": "2026-12-09",
+      "url": "https://thenextweb.com/news/canva-cora-ai-agent-jumped-the-gun"
+    }
+  ]
+}
