@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 12 Dec 2026 18:53:13 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 18:52:53 +0000</lastBuildDate>
+  <item>
+    <title>Harness: 81% had an AI agent incident, 59% saw the same one repeat</title>
+    <link>https://www.vishalkumarsarvade.com/blog/harness-81-percent-agent-incidents-59-percent-repeat/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/harness-81-percent-agent-incidents-59-percent-repeat/</guid>
+    <pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
+    <description>A Harness survey of 700 security leaders found 81% had an AI agent incident in the past year and 59% saw the same problem happen repeatedly, while 66% found coding agents security did not know about.</description>
+  </item>
   <item>
     <title>Canva paused its AI agent rollout on cost, rebuilt it 90% cheaper</title>
     <link>https://www.vishalkumarsarvade.com/blog/canva-paused-agent-rollout-cost-rebuilt-90-percent-cheaper/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/red-hat-cio-survey-agent-confidence-data-flow-visibility/</guid>
     <pubDate>Sat, 14 Nov 2026 18:00:00 +0000</pubDate>
     <description>Red Hat&#x27;s survey of South African CIOs found 93% confident their AI agents run securely, yet 61% understand their data flows and 44% see their full software supply chain, Business Day reports.</description>
-  </item>
-  <item>
-    <title>Microsoft 365 outage: email agents face a 48-hour backlog replay</title>
-    <link>https://www.vishalkumarsarvade.com/blog/microsoft-365-outage-agents-delayed-email-replay/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/microsoft-365-outage-agents-delayed-email-replay/</guid>
-    <pubDate>Fri, 13 Nov 2026 18:00:00 +0000</pubDate>
-    <description>Exchange Online failed on November 12 and Outlook reports peaked near 140,000, per CX Today. Microsoft held delayed mail for 48 hours, so agents that act on email may now process requests people already handled.</description>
   </item>
 </channel>
 </rss>

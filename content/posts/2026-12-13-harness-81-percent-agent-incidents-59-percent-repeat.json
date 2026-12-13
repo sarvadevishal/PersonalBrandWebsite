@@ -1,0 +1,18 @@
+{
+  "slug": "harness-81-percent-agent-incidents-59-percent-repeat",
+  "date": "2026-12-13",
+  "title": "Harness: 81% had an AI agent incident, 59% saw the same one repeat",
+  "summary": "A Harness survey of 700 security leaders found 81% had an AI agent incident in the past year and 59% saw the same problem happen repeatedly, while 66% found coding agents security did not know about.",
+  "tags": ["Security", "Governance"],
+  "body": [
+    "Harness published The State of AI Agent Security 2026 on December 9, based on a Sapio Research survey of 700 security leaders and practitioners in the US, UK, France, Germany and India [1]. Scale is already high: 41% of organizations run more than 1,000 AI agents in production [1]. Harness reports that 81% had an agent related incident in the past year, and 59% had the same problem happen repeatedly [1]. In 62% of organizations an agent reached data or systems outside its intended scope, and 55% saw an agent take consequential actions without human approval [1].",
+    "SecurityBrief UK's coverage points to a contradiction in the answers. 87% of respondents said they had full visibility into every agent in use, yet 66% had found software development agents their security teams did not know about [2]. 71% believe employees deploy agents faster than security can assess them, and in about a third of organizations, sales, HR and customer service teams can deploy agents without formal IT or security approval [2]. SecurityBrief also notes the release gives no sampling method or margin of error, and every quote comes from Harness staff [2].",
+    "The repeat rate is the finding to sit with. An incident that happens once is a surprise. One that happens again means the fix never reached the agent's permissions, or the next team built a similar agent from scratch. With 80% of respondents calling unsanctioned agents a bigger blind spot than shadow IT [1], the second explanation looks likely.",
+    "For data teams, agents are just new consumers of the warehouse, and we already know how to track consumers. Every agent should run under its own service identity, never a shared or personal credential. Query history tagged by that identity gives lineage from agent to table. Comparing granted privileges with tables actually read shows scope creep before it becomes an incident.",
+    "This week, pull 30 days of query history from your warehouse and list every principal that is not a named human or a known pipeline. Assign each one an owner, or revoke it."
+  ],
+  "sources": [
+    {"title": "New Harness Report Finds AI Agents Are Causing Repeat Security Incidents Inside the Enterprise", "publisher": "Harness", "date": "2026-12-09", "url": "https://www.harness.io/press-and-news/new-harness-report-finds-ai-agents-are-causing-repeat-security-incidents-inside-the-enterprise"},
+    {"title": "Most firms deploy AI agents faster than security can govern", "publisher": "SecurityBrief UK", "date": "2026-12-10", "url": "https://securitybrief.co.uk/story/most-firms-deploy-ai-agents-faster-than-security-can-govern"}
+  ]
+}
