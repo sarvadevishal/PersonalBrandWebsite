@@ -1,0 +1,18 @@
+{
+  "slug": "geneva-association-insurers-agentic-ai-quarter-see-revenue",
+  "date": "2026-12-14",
+  "title": "Geneva Association: 6 in 10 insurers use agents, 1 in 4 see revenue",
+  "summary": "A Geneva Association study of 53 insurers found 60% deploying or scaling agentic AI. Over 80% report productivity gains, but only about a quarter report revenue gains.",
+  "tags": ["ROI", "Enterprise adoption"],
+  "body": [
+    "The Geneva Association, the insurance industry think tank, published Navigating Agentic AI Adoption in Insurance on December 10, based on proprietary data from 53 insurers worldwide [1]. Six in ten are already deploying or scaling agentic AI [1]. Among adopters, two thirds report clear positive returns [1]. More than 80% report productivity gains, half report lower costs, and about a quarter report revenue gains [1].",
+    "Reinsurance News adds the forward view. Within three years, 42% expect agentic AI to become an integral part of operations, and a further 34% expect wider use across the business [2]. The obstacles named are workflow redesign and skills shortages [2]. Data protection, cybersecurity and regulatory compliance sit at the top of the concern list, and human supervision remains the main control [1] [2]. Neither the release nor the coverage describes how returns were measured, and 53 firms is a small sample [1] [2].",
+    "The gap between the numbers is the story. Productivity gains are reported by most respondents, cost reductions by half, revenue by a quarter. Saved hours only become money when someone removes a step, reassigns staff or writes more business. If workflows are not redesigned, which the report names as the main obstacle, the gain stays a time saving on a slide.",
+    "For data teams, this is a measurement problem we can solve. A claim of productivity needs a baseline: cycle time, touches per case and error rate per process, captured before the agent goes live. If human review is the main control, every reviewer decision should land in a table with the agent run ID, so override rates are queryable. Join those tables to cost and revenue data and the ROI question gets an answer from the warehouse instead of a survey.",
+    "This week, pick one process where an agent is live or planned and confirm that its cycle time and error rate before launch are stored somewhere you can query. If they are not, start capturing them now."
+  ],
+  "sources": [
+    {"title": "Six in ten insurers already deploying or scaling agentic AI, new Geneva Association report finds", "publisher": "The Geneva Association via GlobeNewswire", "date": "2026-12-10", "url": "https://www.globenewswire.com/news-release/2026/12/10/3418919/0/en/six-in-ten-insurers-already-deploying-or-scaling-agentic-ai-new-geneva-association-report-finds.html"},
+    {"title": "Agentic AI adoption gathers pace across insurance sector, Geneva Association reports", "publisher": "Reinsurance News", "date": "2026-12-11", "url": "https://www.reinsurancene.ws/agentic-ai-adoption-gathers-pace-across-insurance-sector-geneva-association-reports/"}
+  ]
+}
