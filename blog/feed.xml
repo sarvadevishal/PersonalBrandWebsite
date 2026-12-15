@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 14 Dec 2026 18:47:50 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 18:52:25 +0000</lastBuildDate>
+  <item>
+    <title>FINRA: keep AI agents out of trading systems, log every action</title>
+    <link>https://www.vishalkumarsarvade.com/blog/finra-2027-report-ai-agents-no-trading-access-action-logs/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/finra-2027-report-ai-agents-no-trading-access-action-logs/</guid>
+    <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+    <description>FINRA&#x27;s 2027 oversight report says 25% of member firms use generative AI, double last year, and lists five practices for AI agents, starting with no access to trading, payment or account modification systems.</description>
+  </item>
   <item>
     <title>Geneva Association: 6 in 10 insurers use agents, 1 in 4 see revenue</title>
     <link>https://www.vishalkumarsarvade.com/blog/geneva-association-insurers-agentic-ai-quarter-see-revenue/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/united-airlines-bars-ai-agents-booking-tickets/</guid>
     <pubDate>Mon, 16 Nov 2026 18:00:00 +0000</pubDate>
     <description>United&#x27;s November 11 contract of carriage revision bars AI agents from making, changing or servicing tickets, even under supervision, and backs the rule with eight remedies, from voided tickets to deleted miles.</description>
-  </item>
-  <item>
-    <title>BCG: 73% of big banks permit AI agents, 8% can monitor them fully</title>
-    <link>https://www.vishalkumarsarvade.com/blog/bcg-banks-ai-agents-8-percent-monitoring/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/bcg-banks-ai-agents-8-percent-monitoring/</guid>
-    <pubDate>Sun, 15 Nov 2026 18:00:00 +0000</pubDate>
-    <description>BCG&#x27;s benchmark of 26 systemically important banks found 73% permit AI agents in production for select uses, but only 8% have a standardized framework to monitor and control them.</description>
   </item>
 </channel>
 </rss>

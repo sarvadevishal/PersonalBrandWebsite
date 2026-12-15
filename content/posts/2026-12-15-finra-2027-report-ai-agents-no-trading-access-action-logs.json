@@ -1,0 +1,37 @@
+{
+  "slug": "finra-2027-report-ai-agents-no-trading-access-action-logs",
+  "date": "2026-12-15",
+  "title": "FINRA: keep AI agents out of trading systems, log every action",
+  "summary": "FINRA's 2027 oversight report says 25% of member firms use generative AI, double last year, and lists five practices for AI agents, starting with no access to trading, payment or account modification systems.",
+  "tags": [
+    "Regulation",
+    "Governance"
+  ],
+  "body": [
+    "FINRA, which oversees US broker-dealers, published its 2027 Annual Regulatory Oversight Report on December 7. It says 25% of firms now use generative AI, double the number a year earlier, and that many are beginning to deploy AI agents that complete tasks with minimal human intervention [1]. The report treats agents as their own risk area, with concerns that include unexplained decisions, scope creep and limited auditability [2].",
+    "PPC Land counts five practices for agents: access boundaries, action limits with approvals, detailed activity records, override and shutdown procedures, and phased rollout [3]. The first is the most concrete. Start with very limited access, widen it as confidence grows, and keep AI away from trading, payment and account modification systems [3]. Logs should hold \"sufficient detail to reconstruct what happened and why\" [2].",
+    "None of this is a new rule. The report says it creates no new legal or regulatory requirements, and FINRA is still weighing whether AI calls for more rules or guidance [2] [3]. ComplexDiscovery also points out that the report does not say how many firms were counted or how the data was collected, so read the 25% with care. The recordkeeping section does not mention AI, which leaves open whether prompts, outputs and agent logs are required records [2].",
+    "For data teams, the access practice is a permissions design task. An agent that reads from the warehouse should have its own role, with read grants on named schemas and no write path to systems that move money or change accounts. Check the indirect routes too, such as a reverse ETL job that copies a table the agent can write into an operational system. The logging practice needs more than query history. To explain why an agent acted, we need the prompt, the data it read, the tool call and the approver, joined on one run ID.",
+    "This week, take one agent and list every system its credentials can write to, including through downstream jobs. Remove any write grant that nobody can justify, then try to reconstruct one of its recent actions from the logs alone."
+  ],
+  "sources": [
+    {
+      "title": "FINRA Publishes 2027 Regulatory Oversight Report to Help Firms Enhance Investor Protection",
+      "publisher": "FINRA",
+      "date": "2026-12-07",
+      "url": "https://www.finra.org/media-center/newsreleases/2026/finra-publishes-2027-regulatory-oversight-report-help-firms-enhance"
+    },
+    {
+      "title": "FINRA says a quarter of member firms report using generative AI and flags AI agents as a risk area",
+      "publisher": "ComplexDiscovery",
+      "date": "2026-12-08",
+      "url": "https://complexdiscovery.com/finra-says-a-quarter-of-member-firms-report-using-generative-ai-and-flags-ai-agents-as-a-risk-area/"
+    },
+    {
+      "title": "FINRA's checklist for brokers' AI agents starts with no trading access",
+      "publisher": "PPC Land",
+      "date": "2026-12-14",
+      "url": "https://ppc.land/finras-checklist-for-brokers-ai-agents-starts-with-no-trading-access/"
+    }
+  ]
+}
