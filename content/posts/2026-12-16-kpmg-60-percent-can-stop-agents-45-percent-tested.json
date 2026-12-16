@@ -1,0 +1,37 @@
+{
+  "slug": "kpmg-60-percent-can-stop-agents-45-percent-tested",
+  "date": "2026-12-16",
+  "title": "KPMG: 60% are sure they can stop an AI agent, 45% have tested it",
+  "summary": "KPMG surveyed 300 AI decision-makers at large US public companies. Among those using agents, 60% are confident they could shut one down, but only 45% have tested that in a live or simulated drill.",
+  "tags": [
+    "Governance",
+    "Enterprise adoption"
+  ],
+  "body": [
+    "KPMG surveyed 300 AI decision-makers at US public companies with more than $1 billion in annual revenue and published the results on December 14. It found 48% use agentic or autonomous AI [1]. Of those, 60% are confident they could shut down an agent that behaved unexpectedly, but only 45% have tested that in a live or simulated exercise. Another 40% have not tested it and 15% are unsure, International Accounting Bulletin reports [2].",
+    "The record keeping is thinner still. KPMG says about one-third keep complete, auditable records of what their agents do, while 54% are confident they could reconstruct an agent's actions after an incident [1]. Some of that confidence has no full log behind it. One caution on the data: the shutdown figures cover only the companies using agents, which is fewer than half of the 300 surveyed.",
+    "A drill matters because stopping an agent takes more than one control. Security practitioner Chris Hughes of Resilient Cyber argues that halting the process is the easy part. Copied secrets, valid tokens, subagents and scheduled jobs can all outlive the agent, and he notes that Microsoft Entra access tokens last 60 to 90 minutes by default [3]. A team that has only pressed the button on paper will not know which of these it missed.",
+    "For data teams, the stop path runs through the warehouse. Ending the agent's session does not necessarily cancel a query already running, a job it scheduled or a table it half loaded. Give each agent its own database role, so access can be cut without breaking other pipelines. Tag its queries with a run ID so they can be found and cancelled. Load through staging tables, so a stopped run leaves nothing partial in front of users.",
+    "This week, pick one agent in a test environment and stop it halfway through a write. Time how long it takes until its last query ends and its credentials are refused. Then list what it changed using only the logs, and write down the name of the person allowed to make that call in production."
+  ],
+  "sources": [
+    {
+      "title": "KPMG Survey: Fewer Than Half of Public Companies Using AI Agents Have Tested Whether They Can Stop Them",
+      "publisher": "KPMG",
+      "date": "2026-12-14",
+      "url": "https://kpmg.com/us/en/media/news/fewer-than-half-of-public-companies-using-ai-agents-have-tested-whether-they-can-stop-them.html"
+    },
+    {
+      "title": "KPMG finds gaps in autonomous AI controls at US companies",
+      "publisher": "International Accounting Bulletin via Yahoo Finance",
+      "date": "2026-12-15",
+      "url": "https://finance.yahoo.com/news/kpmg-finds-gaps-autonomous-ai-115836194.html"
+    },
+    {
+      "title": "The AI Kill Switch Isn't One Control, and Stopping the Agent Is The Easy Part",
+      "publisher": "Resilient Cyber",
+      "date": "2026-11-13",
+      "url": "https://www.resilientcyber.io/p/there-is-no-big-red-button-for-ai-agents"
+    }
+  ]
+}

@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 15 Dec 2026 18:52:25 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 18:48:08 +0000</lastBuildDate>
+  <item>
+    <title>KPMG: 60% are sure they can stop an AI agent, 45% have tested it</title>
+    <link>https://www.vishalkumarsarvade.com/blog/kpmg-60-percent-can-stop-agents-45-percent-tested/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/kpmg-60-percent-can-stop-agents-45-percent-tested/</guid>
+    <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
+    <description>KPMG surveyed 300 AI decision-makers at large US public companies. Among those using agents, 60% are confident they could shut one down, but only 45% have tested that in a live or simulated drill.</description>
+  </item>
   <item>
     <title>FINRA: keep AI agents out of trading systems, log every action</title>
     <link>https://www.vishalkumarsarvade.com/blog/finra-2027-report-ai-agents-no-trading-access-action-logs/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/snaplogic-54-percent-abandoned-agent-projects-spend-forecast/</guid>
     <pubDate>Tue, 17 Nov 2026 18:00:00 +0000</pubDate>
     <description>A SnapLogic survey of 1,000 IT decision makers found 54% have abandoned AI projects over unclear value, 89% have seen agent overspend, and only 42% can accurately forecast AI and token spending.</description>
-  </item>
-  <item>
-    <title>United bars AI agents from booking tickets, even with human approval</title>
-    <link>https://www.vishalkumarsarvade.com/blog/united-airlines-bars-ai-agents-booking-tickets/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/united-airlines-bars-ai-agents-booking-tickets/</guid>
-    <pubDate>Mon, 16 Nov 2026 18:00:00 +0000</pubDate>
-    <description>United&#x27;s November 11 contract of carriage revision bars AI agents from making, changing or servicing tickets, even under supervision, and backs the rule with eight remedies, from voided tickets to deleted miles.</description>
   </item>
 </channel>
 </rss>
