@@ -1,0 +1,36 @@
+{
+  "slug": "bloom-agent-skills-2692-names-anyone-can-register",
+  "date": "2026-12-17",
+  "title": "Bloom: AI agent skills point to 2,692 names anyone can register",
+  "summary": "Bloom Security found 5,183 AI agent skills that reference 2,692 names free for anyone to claim. Harmless placeholders it published under such names drew more than 200,000 downloads in 48 hours.",
+  "tags": [
+    "Security",
+    "Governance"
+  ],
+  "body": [
+    "Agent skills are reusable instruction packages, and many tell an agent what to install. Bloom Security checked where those instructions lead. It found 5,183 skills that reference 2,692 names anyone can register, The Hacker News reported on December 17 [1]. Bloom claimed some unregistered package names and published harmless placeholders under them. It counted more than 200,000 downloads in the first 48 hours and says agents at multiple enterprises, including Fortune 500 companies, were among those pulling them [1]. Its public repository lists 11,830 flagged references in agent skills [2].",
+    "A second firm reached a similar result. AIR Security counted 784 npm names that skills, plugins and MCP configs tell agents to install, all registered by outsiders, i10X News reports [3]. i10X checked the npm registry itself and found that one account held 760 of them, marked as placeholders reserved by Bloom. The other 24 belong to three anonymous accounts. AIR reported finding nothing harmful in those [3].",
+    "Two cautions. Bloom's download count is its own figure, and a download does not prove that an agent ran the code. Both firms are security companies, and i10X notes that AIR sells a scanner for agent add-ons [3]. The mechanism is still simple. While a name is unclaimed, the install command fails. Once someone registers it, the same line succeeds, often in a CI job where nobody reviews the step [3].",
+    "For data teams, a skill file deserves the same treatment as pipeline code. An agent that builds models or loads tables often runs beside warehouse credentials, so one bad install could reach the data. Keep approved skills in an internal repository, pin exact versions, and route installs through a package mirror that only serves reviewed names. Log every package an agent installs with its run ID, so a bad dependency can be traced to the tables that run touched.",
+    "This week, search your skills, plugins and MCP configs for npx, npm install, pip install and uvx. For each package name, check who publishes it and when it was created. If the publisher is not the vendor you expected, remove the line, then search CI logs and lockfiles to see whether it already ran."
+  ],
+  "sources": [
+    {
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "publisher": "The Hacker News",
+      "date": "2026-12-17",
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+    },
+    {
+      "title": "Project Dibs",
+      "publisher": "Bloom Security on GitHub",
+      "url": "https://github.com/bloom-security/project-dibs"
+    },
+    {
+      "title": "AI agent skills install 784 npm names their authors never registered",
+      "publisher": "i10X News",
+      "date": "2026-12-16",
+      "url": "https://i10x.ai/news/ai-agent-skills-784-npm-names-taken-over-finders-keepers"
+    }
+  ]
+}

@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 16 Dec 2026 18:48:08 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 18:57:54 +0000</lastBuildDate>
+  <item>
+    <title>Bloom: AI agent skills point to 2,692 names anyone can register</title>
+    <link>https://www.vishalkumarsarvade.com/blog/bloom-agent-skills-2692-names-anyone-can-register/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/bloom-agent-skills-2692-names-anyone-can-register/</guid>
+    <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+    <description>Bloom Security found 5,183 AI agent skills that reference 2,692 names free for anyone to claim. Harmless placeholders it published under such names drew more than 200,000 downloads in 48 hours.</description>
+  </item>
   <item>
     <title>KPMG: 60% are sure they can stop an AI agent, 45% have tested it</title>
     <link>https://www.vishalkumarsarvade.com/blog/kpmg-60-percent-can-stop-agents-45-percent-tested/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/att-500-agent-workflows-human-oversight-accuracy-gate/</guid>
     <pubDate>Wed, 18 Nov 2026 18:00:00 +0000</pubDate>
     <description>AT&amp;T runs nearly 500 agentic workflows in production and keeps a human on each one until accuracy reaches the mid to high 90% range, according to SiliconANGLE.</description>
-  </item>
-  <item>
-    <title>SnapLogic: 54% dropped AI projects, only 42% can forecast agent spend</title>
-    <link>https://www.vishalkumarsarvade.com/blog/snaplogic-54-percent-abandoned-agent-projects-spend-forecast/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/snaplogic-54-percent-abandoned-agent-projects-spend-forecast/</guid>
-    <pubDate>Tue, 17 Nov 2026 18:00:00 +0000</pubDate>
-    <description>A SnapLogic survey of 1,000 IT decision makers found 54% have abandoned AI projects over unclear value, 89% have seen agent overspend, and only 42% can accurately forecast AI and token spending.</description>
   </item>
 </channel>
 </rss>
