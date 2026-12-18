@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 17 Dec 2026 18:57:54 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 18:59:34 +0000</lastBuildDate>
+  <item>
+    <title>JPMorgan gives 11,000 advisors 25+ AI agents, with no outcome data yet</title>
+    <link>https://www.vishalkumarsarvade.com/blog/jpmorgan-private-bank-25-agents-11000-advisors-no-metrics/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/jpmorgan-private-bank-25-agents-11000-advisors-no-metrics/</guid>
+    <pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
+    <description>J.P. Morgan Private Bank is rolling out an assistant backed by more than 25 AI agents to nearly 11,000 advisors. No outcome metrics were published, and Capgemini finds 48% of financial firms cannot consistently show agent ROI.</description>
+  </item>
   <item>
     <title>Bloom: AI agent skills point to 2,692 names anyone can register</title>
     <link>https://www.vishalkumarsarvade.com/blog/bloom-agent-skills-2692-names-anyone-can-register/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/cvs-computer-use-agents-daily-consults-audit-logs/</guid>
     <pubDate>Thu, 19 Nov 2026 18:00:00 +0000</pubDate>
     <description>CVS Health has OpenAI computer-use agents in production handling the system steps for tens of thousands of consults a day, checked through screenshots and action logs, according to Becker&#x27;s and The Decoder.</description>
-  </item>
-  <item>
-    <title>AT&amp;T keeps humans on 500 agent workflows until accuracy hits mid 90s</title>
-    <link>https://www.vishalkumarsarvade.com/blog/att-500-agent-workflows-human-oversight-accuracy-gate/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/att-500-agent-workflows-human-oversight-accuracy-gate/</guid>
-    <pubDate>Wed, 18 Nov 2026 18:00:00 +0000</pubDate>
-    <description>AT&amp;T runs nearly 500 agentic workflows in production and keeps a human on each one until accuracy reaches the mid to high 90% range, according to SiliconANGLE.</description>
   </item>
 </channel>
 </rss>

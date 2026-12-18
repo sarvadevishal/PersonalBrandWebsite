@@ -1,0 +1,38 @@
+{
+  "slug": "jpmorgan-private-bank-25-agents-11000-advisors-no-metrics",
+  "date": "2026-12-18",
+  "title": "JPMorgan gives 11,000 advisors 25+ AI agents, with no outcome data yet",
+  "summary": "J.P. Morgan Private Bank is rolling out an assistant backed by more than 25 AI agents to nearly 11,000 advisors. No outcome metrics were published, and Capgemini finds 48% of financial firms cannot consistently show agent ROI.",
+  "tags": [
+    "Case study",
+    "ROI",
+    "Enterprise adoption"
+  ],
+  "body": [
+    "J.P. Morgan Private Bank is giving nearly 11,000 wealth advisors an assistant backed by more than 25 specialized AI agents, the Bay Area Brief reported on December 17, citing CNBC [1]. The agents help with underwriting loans and credit lines, portfolio analysis, trust administration and tax strategies [1]. A coordinator picks which agents and models handle each task, sending hard problems to frontier models and simple ones to lighter models [2]. Mo Khalifa, head of AI and innovation at the Private Bank, said users see one tool while more than 25 agents work behind it [2]. The system is the third generation of a tool that started in 2023 as a chatbot [1].",
+    "What the reports do not contain is outcome data. Neither gives time saved, accuracy or usage rates, and Emergent describes the productivity gains as company-stated and unverified [2]. That gap is common across the sector. A Capgemini Research Institute survey of 1,100 financial-sector executives found 59% testing or deploying multi-agent systems, 10% running them across the enterprise, and 48% unable to consistently show ROI from AI agents, Poland Insight reported [3].",
+    "The design raises the stakes on measurement. When a coordinator chooses the agent and the model for each request, cost and answer quality depend on routing decisions the advisor never sees. The assistant also suggests actions on its own, such as client outreach after a rate change [1]. And while most agents are built by internal departments, outside agents can be added when they bring capabilities or data the bank lacks [1].",
+    "For data teams, this is the part to copy carefully. Every request should leave a record of which agent ran, which model it used, which data sets and versions it read, and whether the person accepted the output. That record is what lets you prove ROI and audit a single recommendation later. Each outside agent is also a new data boundary, so enforce entitlements in the data layer, not in the prompt.",
+    "This week, pick one agent workflow and write down three measures before it scales: task time against a baseline, acceptance rate, and errors caught in review. Then check that your logs can produce all three per agent and per model."
+  ],
+  "sources": [
+    {
+      "title": "JPMorgan is giving nearly 11,000 wealth advisors 25+ AI agents each",
+      "publisher": "Bay Area Brief",
+      "date": "2026-12-17",
+      "url": "https://thebayareabrief.com/articles/jpmorgan-private-bank-wealth-advisors-25-ai-agents-assistant-dec-17-2026"
+    },
+    {
+      "title": "JPMorgan Gives Private Bankers 25+ AI Agents in One Tool",
+      "publisher": "Emergent",
+      "date": "2026-12-18",
+      "url": "https://emergent.sh/news/jpmorgan-gives-private-bankers-ai-agents"
+    },
+    {
+      "title": "Nearly half of financial firms struggle to prove returns from AI agents",
+      "publisher": "Poland Insight",
+      "date": "2026-12-17",
+      "url": "https://polandinsight.com/financial-firms-ai-agent-returns-55704/"
+    }
+  ]
+}
