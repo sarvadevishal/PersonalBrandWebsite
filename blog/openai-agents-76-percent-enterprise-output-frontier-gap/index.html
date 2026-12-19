@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" data-site-theme="playful">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>
+/* Sets the saved theme before first paint and loads only that theme's fonts. */
+(function(){var d=document,t="playful",F={classic:["https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap"],playful:["https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&display=swap"],vibrant:["https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@700,800,900&f[]=satoshi@400,500,700&display=swap","https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"]},L={};
+try{var s=localStorage.getItem("site-theme");if(F[s])t=s}catch(e){}
+d.documentElement.setAttribute("data-site-theme",t);
+window.__themeFonts=function(n){(F[n]||[]).forEach(function(u){if(L[u])return;L[u]=1;var l=d.createElement("link");l.rel="stylesheet";l.href=u;d.head.appendChild(l)})};
+window.__themeFonts(t)})();
+</script>
+<noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&amp;family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;family=Instrument+Serif:ital@0;1&amp;family=Space+Mono:wght@400;700&amp;display=swap">
+<style>@media (max-width:1100px){#mobileMenu[hidden]{display:block!important;position:static;max-height:none;box-shadow:none}}.menu-btn,.theme-pick{display:none!important}</style>
+</noscript>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%2312263A%22/%3E%3Ctext x=%2216%22 y=%2221%22 font-family=%22monospace%22 font-weight=%22700%22 font-size=%2213%22 fill=%22%23F4D35E%22 text-anchor=%22middle%22%3EVS%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<title>OpenAI: agents produced 76% of its enterprise AI output in November · Vishal Kumar Sarvade</title>
+<meta name="description" content="OpenAI says agent products made 76% of enterprise output tokens in November, up from 38% six months earlier. Token volume measures activity, not results, so data teams need their own outcome metrics.">
+<meta name="author" content="Vishal Kumar Sarvade">
+<meta name="generator" content="build_blog.py">
+<link rel="canonical" href="https://www.vishalkumarsarvade.com/blog/openai-agents-76-percent-enterprise-output-frontier-gap/">
+<meta property="og:url" content="https://www.vishalkumarsarvade.com/blog/openai-agents-76-percent-enterprise-output-frontier-gap/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Vishal Kumar Sarvade">
+<meta property="og:title" content="OpenAI: agents produced 76% of its enterprise AI output in November · Vishal Kumar Sarvade">
+<meta property="og:description" content="OpenAI says agent products made 76% of enterprise output tokens in November, up from 38% six months earlier. Token volume measures activity, not results, so data teams need their own outcome metrics.">
+<meta property="og:image" content="https://www.vishalkumarsarvade.com/assets/og-card.png?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OpenAI: agents produced 76% of its enterprise AI output in November · Vishal Kumar Sarvade">
+<meta name="twitter:description" content="OpenAI says agent products made 76% of enterprise output tokens in November, up from 38% six months earlier. Token volume measures activity, not results, so data teams need their own outcome metrics.">
+<meta name="twitter:image" content="https://www.vishalkumarsarvade.com/assets/og-card.png?v=1">
+<meta name="theme-color" content="#FFFBF2">
+<link rel="stylesheet" href="/assets/site.css?v=6536894c2e">
+<link rel="alternate" type="application/rss+xml" title="Field notes on data and AI agents" href="/blog/feed.xml">
+<meta property="article:published_time" content="2026-12-19">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "OpenAI: agents produced 76% of its enterprise AI output in November", "description": "OpenAI says agent products made 76% of enterprise output tokens in November, up from 38% six months earlier. Token volume measures activity, not results, so data teams need their own outcome metrics.", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "author": {"@type": "Person", "name": "Vishal Kumar Sarvade", "url": "https://www.vishalkumarsarvade.com/"}, "image": "https://www.vishalkumarsarvade.com/assets/og-card.png?v=1", "mainEntityOfPage": "https://www.vishalkumarsarvade.com/blog/openai-agents-76-percent-enterprise-output-frontier-gap/", "keywords": "Enterprise adoption, Data readiness, ROI", "citation": ["https://openai.com/index/enterprise-ai-in-2027/", "https://cryptobriefing.com/openai-ai-usage-gap-frontier-firms/", "https://ppc.land/openai-says-agents-not-chat-now-make-76-of-its-enterprise-ai-output/"]}</script>
+</head>
+<body>
+<span id="top"></span>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="Vishal Kumar Sarvade, home"><span class="mark" aria-hidden="true">VS</span><span class="brand-name">Vishal Kumar Sarvade</span></a>
+    <nav class="links" aria-label="Sections">
+      <a href="/#work">Work</a>
+      <a href="/#platform">Platform</a>
+      <a href="/#ai">AI</a>
+      <a href="/blog/" aria-current="true">Blog</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#writing">Writing</a>
+      <a href="/#about">About</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="theme-pick">
+        <button class="theme-btn" type="button" title="Change the design theme" aria-haspopup="true" aria-expanded="false" aria-label="Design theme"><span class="theme-dot" aria-hidden="true"></span><span class="theme-name">Playful</span><svg class="theme-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+        <div class="theme-menu" role="menu" aria-label="Choose a design theme" hidden>
+          <button type="button" role="menuitemradio" aria-checked="false" data-theme="vibrant"><span class="sw sw-vibrant" aria-hidden="true"></span>Vibrant<small>Modern · emerald and orange</small></button>
+          <button type="button" role="menuitemradio" aria-checked="false" data-theme="classic"><span class="sw sw-classic" aria-hidden="true"></span>Classic<small>Editorial · navy and cobalt</small></button>
+          <button type="button" role="menuitemradio" aria-checked="false" data-theme="playful"><span class="sw sw-playful" aria-hidden="true"></span>Playful<small>Default · teal, sun and coral</small></button>
+        </div>
+      </div>
+      <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="wrap mobile-menu" id="mobileMenu" hidden>
+    <a href="/#work">Work</a><a href="/#platform">Platform</a><a href="/#ai">AI</a><a href="/blog/">Blog</a><a href="/#experience">Experience</a><a href="/#writing">Writing</a><a href="/#about">About</a><a href="/#contact">Contact</a>
+  </div>
+</header>
+<main id="main">
+<section class="section" style="padding-top:56px">
+  <div class="wrap">
+    <article class="post">
+      <div class="eyebrow"><a href="/blog/" style="color:inherit;text-decoration:none">Blog</a> · <time datetime="2026-12-19">Dec 19, 2026</time> · 2 min read</div>
+      <h1>OpenAI: agents produced 76% of its enterprise AI output in November</h1>
+      <p class="dek">OpenAI says agent products made 76% of enterprise output tokens in November, up from 38% six months earlier. Token volume measures activity, not results, so data teams need their own outcome metrics.</p>
+      <div class="bl-tags"><span>Enterprise adoption</span><span>Data readiness</span><span>ROI</span></div>
+      <div class="post-body">
+        <p>OpenAI published enterprise usage data on December 15 showing that its agent products, Codex, ChatGPT Work and Dots, produced 76% of enterprise output tokens in November, up from 38% six months earlier<sup><a href="#src-1" aria-label="Source 1">1</a></sup>. A year earlier the share was 3%, all from Codex<sup><a href="#src-1" aria-label="Source 1">1</a></sup>. The agent share ranged from 62% in finance and insurance to 82% in manufacturing<sup><a href="#src-1" aria-label="Source 1">1</a></sup>. OpenAI also says frontier firms generated 8.1 times as many output tokens per active user as typical firms, up from 4.9 times in May<sup><a href="#src-1" aria-label="Source 1">1</a></sup>.</p>
+        <p>The gap is wider for the more autonomous features. OpenAI reports that 15% of users at frontier firms regularly used computer use, against 2% at typical firms<sup><a href="#src-1" aria-label="Source 1">1</a></sup>. PPC Land, reviewing the report, found that in every plugin category more than 30% of users with permission to connect a plugin had not done so<sup><a href="#src-3" aria-label="Source 3">3</a></sup>. Crypto Briefing noted that the figures come from OpenAI&#x27;s own platform and that token volume measures activity, not business results<sup><a href="#src-2" aria-label="Source 2">2</a></sup>.</p>
+        <p>That is the tension in the report. The headline number is a usage metric from a vendor that sells usage. The customer outcomes it lists, such as BNY cutting legal review time by 75% across more than 3,000 vendor agreements a year, are company-stated<sup><a href="#src-1" aria-label="Source 1">1</a></sup>, and PPC Land points out that the report gives no absolute volumes or customer counts<sup><a href="#src-3" aria-label="Source 3">3</a></sup>. What the data does show is a change in how the output is produced: most of it now comes from agents working through tools, not from people reading chat replies.</p>
+        <p>For data teams, that shift changes where the risk sits. Agent output lands in tables, files and tickets, and it gets there through plugins and connectors. Each connector is an access path that needs an owner, scoped permissions and a log you can query. Record lineage for agent writes: which agent, which connector, which data sets. And measure outcomes yourself, such as rows changed, jobs triggered and cost per completed task, because tokens per user will not tell you whether the work was right.</p>
+        <p>This week, export the list of connectors and plugins enabled in your AI workspace. Match each one to an owner and the data sets it can reach, and flag any that can write to production data without a queryable audit log.</p>
+      </div>
+      <section class="sources" aria-labelledby="src-title">
+        <div class="eyebrow" id="src-title">Sources</div>
+        <ol>
+        <li id="src-1"><b>OpenAI</b> · Dec 15, 2026<br><a href="https://openai.com/index/enterprise-ai-in-2027/" target="_blank" rel="noopener">AI use is accelerating. So is the gap between companies.</a></li>
+        <li id="src-2"><b>Crypto Briefing</b> · Dec 15, 2026<br><a href="https://cryptobriefing.com/openai-ai-usage-gap-frontier-firms/" target="_blank" rel="noopener">OpenAI says the AI usage gap between frontier and typical firms is widening</a></li>
+        <li id="src-3"><b>PPC Land</b> · Dec 19, 2026<br><a href="https://ppc.land/openai-says-agents-not-chat-now-make-76-of-its-enterprise-ai-output/" target="_blank" rel="noopener">OpenAI says agents, not chat, now make 76% of its enterprise AI output</a></li>
+        </ol>
+      </section>
+      <aside class="author" aria-label="About the author">
+        <img src="/assets/vishal-headshot-160.jpg?v=3" width="64" height="64" alt="" loading="lazy" decoding="async">
+        <p><b>Vishal Kumar Sarvade</b> is a Technical Architect in the San Francisco Bay Area with 12+ years building cloud data platforms on Amazon Redshift. <a href="/">More about him</a> · <a href="https://www.linkedin.com/in/vishalkumarsarvade/" target="_blank" rel="noopener">LinkedIn</a></p>
+      </aside>
+      <nav class="post-nav" aria-label="More posts"><a href="/blog/jpmorgan-private-bank-25-agents-11000-advisors-no-metrics/">← JPMorgan gives 11,000 advisors 25+ AI agents, with no outcome data yet</a></nav>
+      <div class="bl-foot"><a href="/blog/">All posts</a><a href="/blog/feed.xml">RSS feed</a></div>
+    </article>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Vishal Kumar Sarvade · Building data platforms since 2014</span>
+    <span><a href="/blog/feed.xml">RSS</a> · <a href="#top">Back to top</a></span>
+  </div>
+</footer>
+<script src="/assets/theme.js?v=2c72460e5f" defer></script>
+</body>
+</html>

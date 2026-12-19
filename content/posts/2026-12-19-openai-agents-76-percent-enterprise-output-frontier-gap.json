@@ -1,0 +1,19 @@
+{
+  "slug": "openai-agents-76-percent-enterprise-output-frontier-gap",
+  "date": "2026-12-19",
+  "title": "OpenAI: agents produced 76% of its enterprise AI output in November",
+  "summary": "OpenAI says agent products made 76% of enterprise output tokens in November, up from 38% six months earlier. Token volume measures activity, not results, so data teams need their own outcome metrics.",
+  "tags": ["Enterprise adoption", "Data readiness", "ROI"],
+  "body": [
+    "OpenAI published enterprise usage data on December 15 showing that its agent products, Codex, ChatGPT Work and Dots, produced 76% of enterprise output tokens in November, up from 38% six months earlier [1]. A year earlier the share was 3%, all from Codex [1]. The agent share ranged from 62% in finance and insurance to 82% in manufacturing [1]. OpenAI also says frontier firms generated 8.1 times as many output tokens per active user as typical firms, up from 4.9 times in May [1].",
+    "The gap is wider for the more autonomous features. OpenAI reports that 15% of users at frontier firms regularly used computer use, against 2% at typical firms [1]. PPC Land, reviewing the report, found that in every plugin category more than 30% of users with permission to connect a plugin had not done so [3]. Crypto Briefing noted that the figures come from OpenAI's own platform and that token volume measures activity, not business results [2].",
+    "That is the tension in the report. The headline number is a usage metric from a vendor that sells usage. The customer outcomes it lists, such as BNY cutting legal review time by 75% across more than 3,000 vendor agreements a year, are company-stated [1], and PPC Land points out that the report gives no absolute volumes or customer counts [3]. What the data does show is a change in how the output is produced: most of it now comes from agents working through tools, not from people reading chat replies.",
+    "For data teams, that shift changes where the risk sits. Agent output lands in tables, files and tickets, and it gets there through plugins and connectors. Each connector is an access path that needs an owner, scoped permissions and a log you can query. Record lineage for agent writes: which agent, which connector, which data sets. And measure outcomes yourself, such as rows changed, jobs triggered and cost per completed task, because tokens per user will not tell you whether the work was right.",
+    "This week, export the list of connectors and plugins enabled in your AI workspace. Match each one to an owner and the data sets it can reach, and flag any that can write to production data without a queryable audit log."
+  ],
+  "sources": [
+    {"title": "AI use is accelerating. So is the gap between companies.", "publisher": "OpenAI", "date": "2026-12-15", "url": "https://openai.com/index/enterprise-ai-in-2027/"},
+    {"title": "OpenAI says the AI usage gap between frontier and typical firms is widening", "publisher": "Crypto Briefing", "date": "2026-12-15", "url": "https://cryptobriefing.com/openai-ai-usage-gap-frontier-firms/"},
+    {"title": "OpenAI says agents, not chat, now make 76% of its enterprise AI output", "publisher": "PPC Land", "date": "2026-12-19", "url": "https://ppc.land/openai-says-agents-not-chat-now-make-76-of-its-enterprise-ai-output/"}
+  ]
+}

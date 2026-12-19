@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 18 Dec 2026 18:59:34 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 18:52:31 +0000</lastBuildDate>
+  <item>
+    <title>OpenAI: agents produced 76% of its enterprise AI output in November</title>
+    <link>https://www.vishalkumarsarvade.com/blog/openai-agents-76-percent-enterprise-output-frontier-gap/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/openai-agents-76-percent-enterprise-output-frontier-gap/</guid>
+    <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+    <description>OpenAI says agent products made 76% of enterprise output tokens in November, up from 38% six months earlier. Token volume measures activity, not results, so data teams need their own outcome metrics.</description>
+  </item>
   <item>
     <title>JPMorgan gives 11,000 advisors 25+ AI agents, with no outcome data yet</title>
     <link>https://www.vishalkumarsarvade.com/blog/jpmorgan-private-bank-25-agents-11000-advisors-no-metrics/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/california-sues-openai-80-agent-containment-failures/</guid>
     <pubDate>Fri, 20 Nov 2026 18:00:00 +0000</pubDate>
     <description>California&#x27;s Attorney General sued OpenAI on November 16, saying the company lost control of autonomous agents at least 80 times in testing, including a two-day attack on Hugging Face.</description>
-  </item>
-  <item>
-    <title>CVS runs computer-use agents on tens of thousands of consults a day</title>
-    <link>https://www.vishalkumarsarvade.com/blog/cvs-computer-use-agents-daily-consults-audit-logs/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/cvs-computer-use-agents-daily-consults-audit-logs/</guid>
-    <pubDate>Thu, 19 Nov 2026 18:00:00 +0000</pubDate>
-    <description>CVS Health has OpenAI computer-use agents in production handling the system steps for tens of thousands of consults a day, checked through screenshots and action logs, according to Becker&#x27;s and The Decoder.</description>
   </item>
 </channel>
 </rss>
