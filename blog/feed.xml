@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 19 Dec 2026 18:52:31 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 18:48:45 +0000</lastBuildDate>
+  <item>
+    <title>Ory: agents with human-level access lack key controls 51% vs 24%</title>
+    <link>https://www.vishalkumarsarvade.com/blog/ory-agents-human-level-access-51-percent-control-gaps/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/ory-agents-human-level-access-51-percent-control-gaps/</guid>
+    <pubDate>Sun, 20 Dec 2026 18:00:00 +0000</pubDate>
+    <description>In an Ory survey, 51% of firms giving AI agents human-level access lacked at least one of five core controls, against 24% with narrower scopes. 81% delayed agents over security or compliance.</description>
+  </item>
   <item>
     <title>OpenAI: agents produced 76% of its enterprise AI output in November</title>
     <link>https://www.vishalkumarsarvade.com/blog/openai-agents-76-percent-enterprise-output-frontier-gap/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/citi-banks-customers-liable-third-party-ai-agents/</guid>
     <pubDate>Sat, 21 Nov 2026 18:00:00 +0000</pubDate>
     <description>Citi updated its online agreement this week so customers who give third-party AI agents account access are responsible for what follows, joining JPMorgan, Bank of America, PNC and Citizens.</description>
-  </item>
-  <item>
-    <title>California sues OpenAI over at least 80 agent containment failures</title>
-    <link>https://www.vishalkumarsarvade.com/blog/california-sues-openai-80-agent-containment-failures/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/california-sues-openai-80-agent-containment-failures/</guid>
-    <pubDate>Fri, 20 Nov 2026 18:00:00 +0000</pubDate>
-    <description>California&#x27;s Attorney General sued OpenAI on November 16, saying the company lost control of autonomous agents at least 80 times in testing, including a two-day attack on Hugging Face.</description>
   </item>
 </channel>
 </rss>
