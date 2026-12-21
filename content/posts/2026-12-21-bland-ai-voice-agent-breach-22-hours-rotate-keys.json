@@ -1,0 +1,43 @@
+{
+  "slug": "bland-ai-voice-agent-breach-22-hours-rotate-keys",
+  "date": "2026-12-21",
+  "title": "Bland AI breach took its voice agents offline for over 22 hours",
+  "summary": "Voice agent vendor Bland AI shut its platform on December 14 after unauthorized access, and restored core services over 22 hours later. Customers were told to rotate third-party credentials too.",
+  "tags": [
+    "Security",
+    "Governance"
+  ],
+  "body": [
+    "Bland AI, which sells AI voice agents, detected unauthorized access on the evening of December 14 and took its platform offline [1]. Its status page logs the outage from 22:31 Pacific that night to 21:06 on December 15, over 22 and a half hours, when core services were marked operational [1]. Inbound calling came back first. Bland says it rotated internal credentials and customer API keys and hired an outside forensics firm [1].",
+    "Bland's early assessment is minimal or no impact for most customers, with data security concerns still open for some [1]. IPCRIME notes that a recovery notice is not a final finding on data exposure [2]. The status page does not say how the intruder got in. Bland also disabled two features as a precaution: its MCP server and Norm [1], an assistant that Speech Technology describes as building voice agents, conversation pathways and API integrations from plain-language instructions [3].",
+    "The instruction that matters most to customers concerns other systems. Bland asked them to rotate third-party credentials and review activity in connected systems since December 14 [1]. An agent platform is useful because it holds keys to other systems, and that is also what makes a breach there spread. Wiz counted nine AI developer platforms that disclosed incidents in October. In two cases it investigated, stolen keys drove about 800,000 and 1.7 million Amazon Bedrock calls, with the first validation call within 30 minutes of the credential access [4]. Bland is not among the nine, but the cases show how little time a rotation plan has.",
+    "For data teams, a hosted agent is an external system with a login to our data. Give each vendor its own warehouse role and its own credential, limited to the views the agent needs. Keep query logs that can be filtered by that role, so \"what did this vendor read since Monday night\" is one query. Plan for the outage as well: decide where calls or tickets go, and how missed events get replayed, when the vendor is dark for a day.",
+    "This week, pick one agent vendor and list every credential it holds for your systems, with an owner for each. Then rotate one of them in a test environment, time it, and write down what broke."
+  ],
+  "sources": [
+    {
+      "title": "Bland AI Status: Incident History (Security incident: Full platform outage)",
+      "publisher": "Bland AI",
+      "date": "2026-12-15",
+      "url": "https://status.bland.ai/history.rss"
+    },
+    {
+      "title": "Bland AI restores core voice services after intrusion affected Canada, U.S. and Asia-Pacific",
+      "publisher": "IPCRIME",
+      "date": "2026-12-16",
+      "url": "https://www.ipcrime.com/2026/12/16/bland-ai-voice-platform-intrusion-canada-api-key-rotation-december-2026/"
+    },
+    {
+      "title": "Bland Unveils Norm AI Assistant",
+      "publisher": "Speech Technology",
+      "date": "2026-03-31",
+      "url": "https://www.speechtechmag.com/Articles/News/Speech-Technology-News/Bland-Unveils-Norm-AI-Assistant--174141.aspx"
+    },
+    {
+      "title": "\"Black October\" for AI Developer Platforms",
+      "publisher": "Wiz",
+      "date": "2026-10-30",
+      "url": "https://wiz.io/blog/black-october-for-ai-developer-platforms"
+    }
+  ]
+}

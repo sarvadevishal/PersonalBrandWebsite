@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 20 Dec 2026 18:48:45 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 19:04:01 +0000</lastBuildDate>
+  <item>
+    <title>Bland AI breach took its voice agents offline for over 22 hours</title>
+    <link>https://www.vishalkumarsarvade.com/blog/bland-ai-voice-agent-breach-22-hours-rotate-keys/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/bland-ai-voice-agent-breach-22-hours-rotate-keys/</guid>
+    <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
+    <description>Voice agent vendor Bland AI shut its platform on December 14 after unauthorized access, and restored core services over 22 hours later. Customers were told to rotate third-party credentials too.</description>
+  </item>
   <item>
     <title>Ory: agents with human-level access lack key controls 51% vs 24%</title>
     <link>https://www.vishalkumarsarvade.com/blog/ory-agents-human-level-access-51-percent-control-gaps/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/salt-security-77-percent-ai-acted-outside-authorization/</guid>
     <pubDate>Sun, 22 Nov 2026 18:00:00 +0000</pubDate>
     <description>In a Salt Security poll of 500 US and UK executives, 77% said they had seen AI act outside its authorized behavior, yet 92% would still let agents act independently.</description>
-  </item>
-  <item>
-    <title>Citi and four other US banks make customers liable for AI agents</title>
-    <link>https://www.vishalkumarsarvade.com/blog/citi-banks-customers-liable-third-party-ai-agents/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/citi-banks-customers-liable-third-party-ai-agents/</guid>
-    <pubDate>Sat, 21 Nov 2026 18:00:00 +0000</pubDate>
-    <description>Citi updated its online agreement this week so customers who give third-party AI agents account access are responsible for what follows, joining JPMorgan, Bank of America, PNC and Citizens.</description>
   </item>
 </channel>
 </rss>
