@@ -1,0 +1,37 @@
+{
+  "slug": "anthropic-43000-agents-third-of-output-checking-work",
+  "date": "2026-12-22",
+  "title": "Anthropic: 43,000 agents, and a third of their output is checking work",
+  "summary": "The Anthropic Institute reports about 43,000 internal agents running at once for about 5,300 staff, with about a third of agent output tokens spent checking work. Review capacity is now the constraint.",
+  "tags": [
+    "Workforce",
+    "Case study"
+  ],
+  "body": [
+    "The Anthropic Institute published \"Evidence from scaling agents at Anthropic\" on December 15 [1]. In October, its most-used internal agent platform had about 43,000 agents running at once, up from about 30,000 in August, against about 5,300 employees [1]. The median research-team employee had a daily peak of about 10 agents, and the top 10% peaked at 50 or more [1]. The share of agents working in teams of 10 or more rose from 1% in March to 72% in October [1].",
+    "The more useful numbers are about checking. In October, about a third of agent output tokens went to checking work [1]. In May, an engineer would have needed more than 10 workweeks to read one workweek of agent output [1]. One agent team asked another agent for permission 61,435 times in a single day [1]. HR Director America points out that the headline figures cover only the most-used internal platform and that many rely on Claude's own estimates [2]. The authors say the message and code volume \"almost certainly overstates\" the productivity gain [1].",
+    "Agent counts are easy to grow. Human review is not. Employees elsewhere expect the same problem: in EY's 2026 Work Reimagined Survey of 21,500 employees, 58% said checking the work of AI agents will take more effort than doing the work themselves [3]. When people cannot read everything, the checking moves to agents, to automated tests, or nowhere. Anthropic pairs its scale with controls: traceable agent identities, sandboxes, and an outbound gateway that blocks traffic by default [1].",
+    "For data teams, agents that write pipelines, SQL and table changes create the same review gap. Reading every diff stops scaling, so verification has to move to outcomes: data quality tests on every output table, lineage that records which agent identity changed a model, and query logs filtered by that identity. Track checking cost as its own line, separate from production work. Anthropic also measured durability: about 75% of agent code changes and 85% of people's changes were still largely in place a month later [1]. That is a metric we can copy for agent-written models.",
+    "This week, pick one repository where an agent commits changes. Count last month's merged agent changes, how many a person reviewed, and how many survived 30 days without a rewrite."
+  ],
+  "sources": [
+    {
+      "title": "Evidence from scaling agents at Anthropic",
+      "publisher": "The Anthropic Institute",
+      "date": "2026-12-15",
+      "url": "https://www.anthropic.com/institute/scaling-agents"
+    },
+    {
+      "title": "Anthropic report finds top staff run 50-plus AI agents",
+      "publisher": "HR Director America",
+      "date": "2026-12-17",
+      "url": "https://www.hcamag.com/us/news/general/anthropic-report-finds-top-staff-run-50-plus-ai-agents/601425"
+    },
+    {
+      "title": "EY study finds AI is everywhere, but value is lost where work hasn't been redesigned",
+      "publisher": "EY",
+      "date": "2026-12-09",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+    }
+  ]
+}

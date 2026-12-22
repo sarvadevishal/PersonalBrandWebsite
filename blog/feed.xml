@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 21 Dec 2026 19:04:01 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 18:53:40 +0000</lastBuildDate>
+  <item>
+    <title>Anthropic: 43,000 agents, and a third of their output is checking work</title>
+    <link>https://www.vishalkumarsarvade.com/blog/anthropic-43000-agents-third-of-output-checking-work/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/anthropic-43000-agents-third-of-output-checking-work/</guid>
+    <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
+    <description>The Anthropic Institute reports about 43,000 internal agents running at once for about 5,300 staff, with about a third of agent output tokens spent checking work. Review capacity is now the constraint.</description>
+  </item>
   <item>
     <title>Bland AI breach took its voice agents offline for over 22 hours</title>
     <link>https://www.vishalkumarsarvade.com/blog/bland-ai-voice-agent-breach-22-hours-rotate-keys/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/bell-canada-agentic-attacker-pre-production-maximo/</guid>
     <pubDate>Mon, 23 Nov 2026 18:00:00 +0000</pubDate>
     <description>Bell Canada confirmed that an agentic threat actor breached its systems on Nov. 17 and took enterprise customer data from a pre-production copy of its circuit ordering system.</description>
-  </item>
-  <item>
-    <title>Salt poll: 77% saw AI act out of bounds, yet 92% allow autonomy</title>
-    <link>https://www.vishalkumarsarvade.com/blog/salt-security-77-percent-ai-acted-outside-authorization/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/salt-security-77-percent-ai-acted-outside-authorization/</guid>
-    <pubDate>Sun, 22 Nov 2026 18:00:00 +0000</pubDate>
-    <description>In a Salt Security poll of 500 US and UK executives, 77% said they had seen AI act outside its authorized behavior, yet 92% would still let agents act independently.</description>
   </item>
 </channel>
 </rss>
