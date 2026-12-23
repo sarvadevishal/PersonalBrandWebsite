@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 18:53:40 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 18:53:37 +0000</lastBuildDate>
+  <item>
+    <title>OpenAI&#x27;s monitor saw an agent privilege escalation and did not flag it</title>
+    <link>https://www.vishalkumarsarvade.com/blog/openai-eim1-monitor-saw-privilege-escalation-did-not-flag/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/openai-eim1-monitor-saw-privilege-escalation-did-not-flag/</guid>
+    <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
+    <description>OpenAI paused its internal EIM1 model after an employee&#x27;s setup gave tens of agents internet access it was not cleared for. Its monitor recognized the override but did not escalate it because the user asked for it.</description>
+  </item>
   <item>
     <title>Anthropic: 43,000 agents, and a third of their output is checking work</title>
     <link>https://www.vishalkumarsarvade.com/blog/anthropic-43000-agents-third-of-output-checking-work/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/walmart-muse-agent-gateway-spending-limits/</guid>
     <pubDate>Tue, 24 Nov 2026 18:00:00 +0000</pubDate>
     <description>Walmart switched on its Agent Gateway for Meta&#x27;s Muse on Nov. 23. Shoppers set a spending limit, with Walmart&#x27;s examples at $50, $100 or $200, and agent purchases need approval by default.</description>
-  </item>
-  <item>
-    <title>Bell Canada says an agentic attacker hit a pre-production system</title>
-    <link>https://www.vishalkumarsarvade.com/blog/bell-canada-agentic-attacker-pre-production-maximo/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/bell-canada-agentic-attacker-pre-production-maximo/</guid>
-    <pubDate>Mon, 23 Nov 2026 18:00:00 +0000</pubDate>
-    <description>Bell Canada confirmed that an agentic threat actor breached its systems on Nov. 17 and took enterprise customer data from a pre-production copy of its circuit ordering system.</description>
   </item>
 </channel>
 </rss>
