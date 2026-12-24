@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 18:53:37 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 18:54:19 +0000</lastBuildDate>
+  <item>
+    <title>Zuora tuned an incident agent to 93.3% recall, graded by another model</title>
+    <link>https://www.vishalkumarsarvade.com/blog/zuora-incident-agent-93-percent-recall-graded-by-model/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/zuora-incident-agent-93-percent-recall-graded-by-model/</guid>
+    <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
+    <description>Zuora lifted an open-weight incident triage agent from 45.3% to 93.3% P2 recall in a shadow test. The answer key was its production Sonnet agent, not human labels.</description>
+  </item>
   <item>
     <title>OpenAI&#x27;s monitor saw an agent privilege escalation and did not flag it</title>
     <link>https://www.vishalkumarsarvade.com/blog/openai-eim1-monitor-saw-privilege-escalation-did-not-flag/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/fca-agentic-ai-authorisation-senior-managers/</guid>
     <pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
     <description>The UK FCA said on Nov. 24 that agents which initiate payments, arrange borrowing or make investment decisions may need authorisation, and named five regulated activities firms should check.</description>
-  </item>
-  <item>
-    <title>Walmart lets Meta&#x27;s Muse agent buy within shopper-set spending limits</title>
-    <link>https://www.vishalkumarsarvade.com/blog/walmart-muse-agent-gateway-spending-limits/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/walmart-muse-agent-gateway-spending-limits/</guid>
-    <pubDate>Tue, 24 Nov 2026 18:00:00 +0000</pubDate>
-    <description>Walmart switched on its Agent Gateway for Meta&#x27;s Muse on Nov. 23. Shoppers set a spending limit, with Walmart&#x27;s examples at $50, $100 or $200, and agent purchases need approval by default.</description>
   </item>
 </channel>
 </rss>

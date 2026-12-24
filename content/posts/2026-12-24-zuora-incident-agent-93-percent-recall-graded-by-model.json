@@ -1,0 +1,38 @@
+{
+  "slug": "zuora-incident-agent-93-percent-recall-graded-by-model",
+  "date": "2026-12-24",
+  "title": "Zuora tuned an incident agent to 93.3% recall, graded by another model",
+  "summary": "Zuora lifted an open-weight incident triage agent from 45.3% to 93.3% P2 recall in a shadow test. The answer key was its production Sonnet agent, not human labels.",
+  "tags": [
+    "Case study",
+    "Data readiness",
+    "Governance"
+  ],
+  "body": [
+    "On December 22, AWS and Zuora published a case study on Zuora's Customer Reliability Engineering agent. It runs SQL against a telemetry database to investigate anomalies and returns a verdict of P2, P3, P4 or no incident [1]. The agent has read-only access and handles 80 to 100 alerts a day [1]. Zuora built 3,098 training tasks from production traces and tuned an open-weight Qwen3.6-27B model with an optimized prompt and multi-turn reinforcement learning [1]. In a live shadow test, its recall on P2 incidents rose from 45.3% to 93.3% [1].",
+    "Zuora had no human labels at scale, so the verdicts of its production agent, running Claude Sonnet 4.5, served as the answer key [1]. AI News points out that this makes Sonnet the benchmark rather than ground truth, and that the shadow agent's verdicts never reached on-call engineers [2]. Data Phoenix adds that a P2, P3 or P4 verdict counted as a catch, that the case study includes no independently scored results, and that it does not say when the tuned model goes live [3]. Zuora wanted the same agent on a model it could customize [2].",
+    "The result is real progress, and it is also a measure of agreement with one model. A 93.3% recall against Sonnet shows the new agent behaves like the old one. It does not show how often either one misses a true incident. Copy this pattern and the old agent's blind spots become the training target.",
+    "For data teams, the useful part is that the training set came from operational data. Past investigations were replayed against frozen telemetry snapshots stored in Amazon S3, and the mock environment kept about 85% of the production agent's P2 patterns [1]. That only works if traces capture every tool call and query result, snapshots are versioned, and telemetry tables are stable enough to replay. Behavior changes also show up in the traces: sessions that queried the last 30 days of history went from 30% to 99% [1].",
+    "This week, pick one agent you run and check whether its traces store the full query text and results for each tool call. Then pull 50 recent verdicts and have an engineer label them by hand, so you have a small human-scored set to compare any future model against."
+  ],
+  "sources": [
+    {
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "publisher": "AWS Machine Learning Blog",
+      "date": "2026-12-22",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
+    },
+    {
+      "title": "Why Zuora switched its incident agent from Sonnet to Qwen",
+      "publisher": "AI News",
+      "date": "2026-12-23",
+      "url": "https://www.artificialintelligence-news.com/news/why-zuora-switched-incident-agent-from-sonnet-to-qwen/"
+    },
+    {
+      "title": "Zuora says tuned Qwen flagged 93.3% of live agent's P2 alerts in shadow test",
+      "publisher": "Data Phoenix",
+      "date": "2026-12-23",
+      "url": "https://dataphoenix.info/news/zuora-agent-triage-shadow-test-production-traces"
+    }
+  ]
+}
