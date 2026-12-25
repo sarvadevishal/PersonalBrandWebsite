@@ -1,0 +1,38 @@
+{
+  "slug": "pwc-india-99-percent-agentic-activity-23-percent-production",
+  "date": "2026-12-25",
+  "title": "PwC India: 99% have agentic AI activity, 23% run agents in production",
+  "summary": "PwC India's index of 230 enterprises found 99% report some agentic AI activity but only 23% have agents in production, and 85% still track AI with soft or unmeasured indicators.",
+  "tags": [
+    "Enterprise adoption",
+    "Data readiness",
+    "ROI"
+  ],
+  "body": [
+    "PwC India released its AI Readiness and Maturity Index 2026 this week. It scored 230 enterprises across five industry groups, surveyed in May and June 2026 [1]. Almost all of them, 99%, report some level of agentic AI activity, but only 23% have deployed AI agents in production [1]. Global capability centres do better at 39%, against 16% for domestic enterprises [1].",
+    "The rest of the index hints at why the gap is so wide. Only 34% of the firms have comprehensive AI governance frameworks, and the report links stronger governance to higher pilot to production conversion [3]. And while 46% have adopted advanced AI tools, 85% still measure AI through soft or unmeasured performance indicators [1]. Sachin Arora, Partner for AI at PwC India, said the biggest challenge \"is not AI adoption, but taking solutions from pilots to production\" [2].",
+    "The tension sits in the returns figure. PwC India reports that 76% of firms have started realising returns from AI [1]. With 85% relying on soft indicators, many of those returns may be claimed rather than measured. Experimenting with agents is now close to universal. Proving that one pays off is not, and that gap is what keeps pilots from getting production budgets. The sample is Indian enterprises, so treat it as one market's view.",
+    "For data teams, the report's own prescription is familiar. It stresses giving AI systems structured access to enterprise knowledge such as business hierarchies, performance metrics and decision rules [2]. That is a semantic layer job: governed metric definitions with named owners, hierarchies that do not drift between systems, and access control enforced at the table and row level rather than in the prompt. Measurement is a data problem too. You cannot show hard outcomes later if nobody captured a baseline before the agent went live, or if agent runs cannot be joined to the business tables they were meant to move.",
+    "This week, pick one agent pilot and write down the single hard metric it should change. Pull that metric's baseline from the warehouse now, and make sure every agent run is logged with an ID that joins to the same table."
+  ],
+  "sources": [
+    {
+      "title": "86% of Indian firms are scaling AI, but only 13% have achieved advanced maturity: PwC",
+      "publisher": "Business Today",
+      "date": "2026-12-24",
+      "url": "https://www.businesstoday.in/technology/story/86-of-indian-firms-are-scaling-ai-but-only-13-have-achieved-advanced-maturity-pwc-575625-2026-12-24"
+    },
+    {
+      "title": "86% Scale AI, Only 13% Hit Top Maturity: PwC India",
+      "publisher": "CXOtoday",
+      "date": "2026-12-24",
+      "url": "https://cxotoday.com/ai/86-scale-ai-only-13-hit-top-maturity-pwc-india/"
+    },
+    {
+      "title": "India AI Maturity: Only 13% Reach Top Tier, Says PwC Report",
+      "publisher": "Elets CIO",
+      "date": "2026-12-23",
+      "url": "https://cio.eletsonline.com/artificial-intelligence/pwc-india-ai-maturity-index-2026/77405/"
+    }
+  ]
+}

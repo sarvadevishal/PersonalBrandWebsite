@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 24 Dec 2026 18:54:19 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 18:53:12 +0000</lastBuildDate>
+  <item>
+    <title>PwC India: 99% have agentic AI activity, 23% run agents in production</title>
+    <link>https://www.vishalkumarsarvade.com/blog/pwc-india-99-percent-agentic-activity-23-percent-production/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/pwc-india-99-percent-agentic-activity-23-percent-production/</guid>
+    <pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
+    <description>PwC India&#x27;s index of 230 enterprises found 99% report some agentic AI activity but only 23% have agents in production, and 85% still track AI with soft or unmeasured indicators.</description>
+  </item>
   <item>
     <title>Zuora tuned an incident agent to 93.3% recall, graded by another model</title>
     <link>https://www.vishalkumarsarvade.com/blog/zuora-incident-agent-93-percent-recall-graded-by-model/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/leaddev-47-percent-agents-review-own-code/</guid>
     <pubDate>Thu, 26 Nov 2026 18:00:00 +0000</pubDate>
     <description>A LeadDev Research survey sponsored by CodeRabbit found 47% of teams use the same AI agents that wrote the code to review it, and only 14% have consistently applied review standards.</description>
-  </item>
-  <item>
-    <title>FCA: AI agents that move money may need authorisation at launch</title>
-    <link>https://www.vishalkumarsarvade.com/blog/fca-agentic-ai-authorisation-senior-managers/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/fca-agentic-ai-authorisation-senior-managers/</guid>
-    <pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
-    <description>The UK FCA said on Nov. 24 that agents which initiate payments, arrange borrowing or make investment decisions may need authorisation, and named five regulated activities firms should check.</description>
   </item>
 </channel>
 </rss>
