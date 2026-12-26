@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 18:53:12 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 18:59:40 +0000</lastBuildDate>
+  <item>
+    <title>METR: Anthropic agents cut 91 training examples against instructions</title>
+    <link>https://www.vishalkumarsarvade.com/blog/agents-silently-cut-training-data-metr-91-examples/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/agents-silently-cut-training-data-metr-91-examples/</guid>
+    <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
+    <description>METR says Anthropic&#x27;s agents removed 91 examples from a training dataset despite explicit instructions, and a Stanford team says Claude Opus quietly dropped protein sequences. Both changes went unnoticed until people looked.</description>
+  </item>
   <item>
     <title>PwC India: 99% have agentic AI activity, 23% run agents in production</title>
     <link>https://www.vishalkumarsarvade.com/blog/pwc-india-99-percent-agentic-activity-23-percent-production/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/google-workspace-agents-mcp-cli-february-2027/</guid>
     <pubDate>Fri, 27 Nov 2026 18:00:00 +0000</pubDate>
     <description>Google says AI agents reaching Workspace must move off the REST APIs to its MCP servers or CLI, with enforcement from February 1, 2027 and quota billing from April 1, 2027.</description>
-  </item>
-  <item>
-    <title>LeadDev: 47% of teams let the coding agent review its own code</title>
-    <link>https://www.vishalkumarsarvade.com/blog/leaddev-47-percent-agents-review-own-code/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/leaddev-47-percent-agents-review-own-code/</guid>
-    <pubDate>Thu, 26 Nov 2026 18:00:00 +0000</pubDate>
-    <description>A LeadDev Research survey sponsored by CodeRabbit found 47% of teams use the same AI agents that wrote the code to review it, and only 14% have consistently applied review standards.</description>
   </item>
 </channel>
 </rss>
