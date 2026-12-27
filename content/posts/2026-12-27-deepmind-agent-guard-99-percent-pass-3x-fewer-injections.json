@@ -1,0 +1,37 @@
+{
+  "slug": "deepmind-agent-guard-99-percent-pass-3x-fewer-injections",
+  "date": "2026-12-27",
+  "title": "DeepMind: agent guard passes 99% of actions, cuts injections nearly 3x",
+  "summary": "Google DeepMind says its security oversight agent lets nearly 99% of internal developer actions through untouched and cut successful prompt injections nearly 3x in Gray Swan tests. Most of its decisions are made in code.",
+  "tags": [
+    "Security",
+    "Governance"
+  ],
+  "body": [
+    "On December 21, Google DeepMind described a security oversight agent that reviews each tool action an AI agent proposes before it runs and returns one of three verdicts: Allow, Ask or Deny [1]. DeepMind says it \"makes the majority of decisions in code,\" using deterministic checks and Google security tools such as Open Source Insights, and calls a language model only for targeted judgment calls [1]. It already covers tens of millions of live internal developer actions at Google, and DeepMind says nearly 99% of them pass without interruption [1].",
+    "Dataquest reports that third-party testing by Gray Swan AI, on an agent using Gemini 3.8 Flash, found nearly three times fewer successful prompt injections than existing safeguards alone, and that the results are Google's own reported evaluations, not a guarantee against all prompt injection attacks [2]. DeepMind also reports 4x fewer successful attacks than a purely AI-based monitor in its adversarial tests [1]. AlphaSignal reports the system is rolling out to Auto mode in Google Antigravity and to code execution in the Gemini app [3].",
+    "A monitor that is itself a model can be manipulated by the same hidden instructions it is meant to catch. DeepMind keeps the model on the ambiguous cases and pushes everything else through rules that cannot be talked out of their job [1]. The 99% figure matters as much as the attack rates. A guard that interrupts people all day gets switched off. DeepMind also says plainly that no single safeguard stops every attack [1].",
+    "Two pieces carry over directly to data work. The guard tracks where files and data came from within a session to catch multi-step attacks [1]. That is lineage applied at runtime: an agent that just read an untrusted web page should not write to a production table without a check. The high-stakes actions DeepMind names, sending data to an unfamiliar site and running hard-to-reverse commands, map to egress and destructive SQL in a warehouse [1]. Both can be gated in code with destination allowlists and grants, with every verdict logged.",
+    "This week, pull the statements your agent service accounts ran against the warehouse in the last 30 days. Sort them into allow, ask and deny buckets, then enforce the deny bucket with revoked grants rather than prompt instructions."
+  ],
+  "sources": [
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "publisher": "Google DeepMind",
+      "date": "2026-12-21",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "title": "Google DeepMind AI security agent targets prompt injection attacks",
+      "publisher": "Dataquest",
+      "date": "2026-12-22",
+      "url": "https://www.dqindia.com/cybersecurity/google-deepmind-real-time-security-oversight-ai-agents-copy-12937856"
+    },
+    {
+      "title": "Google DeepMind Builds a Security Gate That Blocks AI Agents From Dangerous Actions",
+      "publisher": "AlphaSignal",
+      "date": "2026-12-22",
+      "url": "https://alphasignal.ai/news/google-deepmind-builds-a-security-gate-that-blocks-ai-agents-from-dangerous"
+    }
+  ]
+}

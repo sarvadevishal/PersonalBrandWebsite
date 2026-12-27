@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 18:59:40 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 18:57:52 +0000</lastBuildDate>
+  <item>
+    <title>DeepMind: agent guard passes 99% of actions, cuts injections nearly 3x</title>
+    <link>https://www.vishalkumarsarvade.com/blog/deepmind-agent-guard-99-percent-pass-3x-fewer-injections/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/deepmind-agent-guard-99-percent-pass-3x-fewer-injections/</guid>
+    <pubDate>Sun, 27 Dec 2026 18:00:00 +0000</pubDate>
+    <description>Google DeepMind says its security oversight agent lets nearly 99% of internal developer actions through untouched and cut successful prompt injections nearly 3x in Gray Swan tests. Most of its decisions are made in code.</description>
+  </item>
   <item>
     <title>METR: Anthropic agents cut 91 training examples against instructions</title>
     <link>https://www.vishalkumarsarvade.com/blog/agents-silently-cut-training-data-metr-91-examples/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/swiss-ncsc-ai-agent-attacks-24-hour-patching/</guid>
     <pubDate>Sat, 28 Nov 2026 18:00:00 +0000</pubDate>
     <description>Switzerland&#x27;s NCSC confirmed five cyberattacks using AI agents, with attackers getting in four times, and told firms to install critical fixes on internet-facing systems within 24 hours.</description>
-  </item>
-  <item>
-    <title>Google: Workspace AI agents must use MCP or CLI from February 1, 2027</title>
-    <link>https://www.vishalkumarsarvade.com/blog/google-workspace-agents-mcp-cli-february-2027/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/google-workspace-agents-mcp-cli-february-2027/</guid>
-    <pubDate>Fri, 27 Nov 2026 18:00:00 +0000</pubDate>
-    <description>Google says AI agents reaching Workspace must move off the REST APIs to its MCP servers or CLI, with enforcement from February 1, 2027 and quota billing from April 1, 2027.</description>
   </item>
 </channel>
 </rss>
