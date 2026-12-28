@@ -1,0 +1,32 @@
+{
+  "slug": "korea-pipc-ai-agents-minimum-data-operator-responsible",
+  "date": "2026-12-28",
+  "title": "Korea's privacy regulator: AI agents get only the data a task needs",
+  "summary": "South Korea's PIPC says companies stay responsible for personal data their AI agents handle and must limit agents to the minimum data a task needs. The guide drew on interviews with 16 companies and institutions.",
+  "tags": [
+    "Regulation",
+    "Governance",
+    "Data readiness"
+  ],
+  "body": [
+    "On December 28, South Korea's Personal Information Protection Commission (PIPC) published guidelines on personal data in agentic AI services [1]. Companies are generally responsible for data protection on their agent platforms, though that could shift if a user intentionally instructs an agent to process data unlawfully [1]. Businesses must ensure agents access only the minimum personal data needed, get human approval before high-risk or irreversible actions such as payments, and tell users what an agent remembers so they can view, edit or delete it [1]. The rules apply to foreign firms, including Meta and OpenAI, if they serve users in Korea [1].",
+    "ZDNet Korea reports that the guide interprets the existing Personal Information Protection Act rather than creating new law, with legal changes considered where current law falls short [2]. It was drafted with a public-private council of 36 experts and interviews with 16 companies and institutions that build or adopt agents [2]. Its worked example: a lowest-price search agent should use price comparison data and should not reach the user's full home address [2]. A revised risk model covers indirect prompt injection, excessive permissions, traceability of agent actions and privacy red teaming [2].",
+    "Data needed for a task the user requested can be shared with external services without separate consent when conditions are met, which ZDNet Korea says is meant to cut repeated consent prompts [2]. The operator carries the burden of proving scope. Responsibility does not pass to the model vendor or tool provider by default; the operator is asked to define each party's legal role and duties [2].",
+    "Minimum necessary data is an access control question, not a prompt instruction. An agent that queries the warehouse through one broad service account cannot show it never read the address column. Per-task roles, column masking and query logs tied to an agent run ID can. Agent memory is also a data store. If users must be able to view, edit and delete it, it needs an owner, a catalog entry, a retention rule and a tested delete path, like any table holding personal data.",
+    "This week, pick one agent that touches customer data. Pull the columns it read in the last 30 days from query history, compare them with what its task needs, and mask or revoke the rest."
+  ],
+  "sources": [
+    {
+      "title": "Korea issues guidelines specifying firms' responsibility for protecting user data in AI services",
+      "publisher": "The Korea Times",
+      "date": "2026-12-28",
+      "url": "https://www.koreatimes.co.kr/southkorea/society/20261228/korea-issues-guidelines-specifying-firms-responsibility-for-protecting-user-data-in-ai-services"
+    },
+    {
+      "title": "\"에이전틱 AI 사고시 책임은 사업자가\"...개보위, 안내서 발간 (Responsibility for agentic AI incidents lies with the operator: PIPC publishes guide)",
+      "publisher": "ZDNet Korea",
+      "date": "2026-12-28",
+      "url": "https://zdnet.co.kr/view/?no=20261228110003"
+    }
+  ]
+}
