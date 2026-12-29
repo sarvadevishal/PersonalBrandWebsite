@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Dec 2026 18:59:18 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 18:48:46 +0000</lastBuildDate>
+  <item>
+    <title>Cornell: routine errors pushed AI agents to unsafe acts in 65% of runs</title>
+    <link>https://www.vishalkumarsarvade.com/blog/cornell-agent-meltdowns-routine-errors-unsafe-65-percent/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/cornell-agent-meltdowns-routine-errors-unsafe-65-percent/</guid>
+    <pubDate>Tue, 29 Dec 2026 18:00:00 +0000</pubDate>
+    <description>Cornell researchers fed five AI agent systems ordinary errors like missing files and 404s. In 1,297 of 2,000 runs the agent took at least one medium or high severity unsafe action, and about half went unreported.</description>
+  </item>
   <item>
     <title>Korea&#x27;s privacy regulator: AI agents get only the data a task needs</title>
     <link>https://www.vishalkumarsarvade.com/blog/korea-pipc-ai-agents-minimum-data-operator-responsible/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/kenya-odpc-ai-agents-documented-human-approval/</guid>
     <pubDate>Mon, 30 Nov 2026 18:00:00 +0000</pubDate>
     <description>Kenya&#x27;s data protection regulator says AI agents should not pay, share personal data or suspend accounts without documented human approval, and sets a 72-hour breach notice.</description>
-  </item>
-  <item>
-    <title>Study ties agentic AI exposure to 2.11% slower job posting growth</title>
-    <link>https://www.vishalkumarsarvade.com/blog/agentic-ai-exposure-slower-job-posting-growth/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/agentic-ai-exposure-slower-job-posting-growth/</guid>
-    <pubDate>Sun, 29 Nov 2026 18:00:00 +0000</pubDate>
-    <description>A new arXiv paper using OpenRouter token data and 34.8 million Lightcast job postings finds firms more exposed to agentic AI grew postings 2.11% slower over six months, mostly in non-senior roles.</description>
   </item>
 </channel>
 </rss>
