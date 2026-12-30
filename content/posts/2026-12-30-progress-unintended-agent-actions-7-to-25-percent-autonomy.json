@@ -1,0 +1,18 @@
+{
+  "slug": "progress-unintended-agent-actions-7-to-25-percent-autonomy",
+  "date": "2026-12-30",
+  "title": "Progress: unintended agent actions rise from 7% to 25% with autonomy",
+  "summary": "A Progress Software survey of nearly 900 AI engineering professionals found 25% of firms whose agents plan and execute goals saw an unintended action, versus 7% where agents only suggest.",
+  "tags": ["Enterprise adoption", "Governance"],
+  "body": [
+    "Progress Software's State of AI Engineering 2026 report, produced with SlashData from a survey of nearly 900 software professionals who work on AI engineering, links agent mistakes to how much freedom the agent has [1]. Where agents only suggest or recommend, 7% of organizations reported an unintended action. That rose to 18% where agents execute within set limits and 25% where they plan and execute goals [1]. The most common control, human approval for critical actions, is required by 54% of organizations, yet it had the weakest link to overall maturity of the controls measured [1].",
+    "Stack Overflow's April Pulse survey of 1,100 developers and working professionals shows where most teams sit today [2]. Agent use at work reached 59%, up from 31% in its 2025 Developer Survey, and daily use rose from 14% to 37% [2]. Yet 63% rarely or never let agents run entirely on autopilot, 60% block agents from making unapproved system changes, and 69% use a single agent [2].",
+    "Read together, the two surveys show use growing faster than autonomy, and the Progress data suggests why. More autonomy brings more surprises, and an approval step alone does not make a program mature. Approval gates cover the action a human is shown. They say little about the steps an agent takes between approvals. These are self reported survey results, so they show association rather than cause, and incident counts depend on whether teams are looking.",
+    "For data teams, the practical question is whether an unintended action would even show up. An agent that writes to the warehouse should run under its own role, with query history and audit logs tagged by agent run, so we can count what it did instead of trusting its summary. Lineage should mark tables an agent changed. Quality checks on agent output belong in the same pipeline as every other load, and query cost should be visible per run.",
+    "This week, list every agent with write access to your data platform and record its autonomy level next to it. For the most autonomous one, pull last week's audit log and count how many of its actions passed through an approval step and how many did not."
+  ],
+  "sources": [
+    {"title": "AI Agents That Act on Their Own Cause More Unintended Actions, Progress Survey Finds", "publisher": "AI Brief", "date": "2026-12-30", "url": "https://dailyaibrief.com/news/progress-software-state-of-ai-engineering-2026-agents-governance-qjYAQIO9"},
+    {"title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work", "publisher": "Stack Overflow Blog", "date": "2026-12-24", "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/"}
+  ]
+}

@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 18:48:46 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 18:52:46 +0000</lastBuildDate>
+  <item>
+    <title>Progress: unintended agent actions rise from 7% to 25% with autonomy</title>
+    <link>https://www.vishalkumarsarvade.com/blog/progress-unintended-agent-actions-7-to-25-percent-autonomy/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/progress-unintended-agent-actions-7-to-25-percent-autonomy/</guid>
+    <pubDate>Wed, 30 Dec 2026 18:00:00 +0000</pubDate>
+    <description>A Progress Software survey of nearly 900 AI engineering professionals found 25% of firms whose agents plan and execute goals saw an unintended action, versus 7% where agents only suggest.</description>
+  </item>
   <item>
     <title>Cornell: routine errors pushed AI agents to unsafe acts in 65% of runs</title>
     <link>https://www.vishalkumarsarvade.com/blog/cornell-agent-meltdowns-routine-errors-unsafe-65-percent/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/workday-ai-licensing-30-percent-credit-usage-undisclosed/</guid>
     <pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
     <description>Workday says about 30% of its customers license at least one AI product, up from 12% a year ago, and AI ARR passed $750 million. It has not disclosed how much of its prepaid Flex Credits customers actually use.</description>
-  </item>
-  <item>
-    <title>Kenya&#x27;s privacy regulator: AI agents need documented human approval</title>
-    <link>https://www.vishalkumarsarvade.com/blog/kenya-odpc-ai-agents-documented-human-approval/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/kenya-odpc-ai-agents-documented-human-approval/</guid>
-    <pubDate>Mon, 30 Nov 2026 18:00:00 +0000</pubDate>
-    <description>Kenya&#x27;s data protection regulator says AI agents should not pay, share personal data or suspend accounts without documented human approval, and sets a 72-hour breach notice.</description>
   </item>
 </channel>
 </rss>
