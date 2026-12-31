@@ -1,0 +1,19 @@
+{
+  "slug": "fca-1-in-8-let-agents-invest-never-share-bank-logins",
+  "date": "2026-12-31",
+  "title": "FCA: 1 in 8 UK adults would let an AI agent invest without approval",
+  "summary": "FCA research by Attest found 12% of 667 UK adults would let an AI agent invest £100 without approving each trade. The regulator told consumers never to give agents their bank logins.",
+  "tags": ["Regulation", "Security"],
+  "body": [
+    "The UK Financial Conduct Authority published consumer research on December 29 showing how far people are willing to hand money decisions to AI agents [1]. In a survey of 667 UK adults run by Attest for the FCA, 12% said they would let a personal AI agent invest £100 for them without approving every trade, 8% within limits they set and 4% with no limits at all [1]. Use is already real among younger adults: 30% of 18 to 24 year olds have used a personal AI agent, against 16% of all adults [1]. The FCA's advice was blunt: never share banking passwords or login details with an agent, set limits, and know how to stop it or remove its access [1].",
+    "Banks are not waiting. Al Jazeera, reporting with Reuters, notes that HSBC is among UK banks that have banned customers from using AI agents to access their accounts or make online transactions, including payments [2]. The FCA's own guidance for firms, published in November, lists accepting security credentials an agent obtained from a customer as an area for improvement, and points to regulated open banking instead [3].",
+    "The tension sits in the protection gap. The FCA found 32% would not expect any protection if an agent's investment lost money, and 18% do not know what would apply [1]. Consumers are ready to delegate before anyone has explained who carries the loss.",
+    "For data teams on the receiving end, the first problem is identity. The FCA expects firms to establish whether they are dealing with the consumer or an agent, and to record the agent's identity, authority and actions [3]. An agent logging in with a customer's password looks like the customer in every session table, fraud model and audit log we run. If agent traffic cannot be told apart at ingestion, lineage and access reviews will attribute its actions to a person who may never have seen them.",
+    "This week, check whether your session and transaction tables carry any field that separates a human login from automated or agent access. If none exists, add one at the identity layer and backfill what your authentication logs can support."
+  ],
+  "sources": [
+    {"title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf", "publisher": "Financial Conduct Authority", "date": "2026-12-29", "url": "https://fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"},
+    {"title": "UK watchdog warns consumers against sharing bank logins with AI agents", "publisher": "Al Jazeera", "date": "2026-12-29", "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents"},
+    {"title": "Personal AI agents: good practice and areas for improvement", "publisher": "Financial Conduct Authority", "date": "2026-11-30", "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents"}
+  ]
+}

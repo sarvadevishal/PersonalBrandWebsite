@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 18:52:46 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 18:53:35 +0000</lastBuildDate>
+  <item>
+    <title>FCA: 1 in 8 UK adults would let an AI agent invest without approval</title>
+    <link>https://www.vishalkumarsarvade.com/blog/fca-1-in-8-let-agents-invest-never-share-bank-logins/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/fca-1-in-8-let-agents-invest-never-share-bank-logins/</guid>
+    <pubDate>Thu, 31 Dec 2026 18:00:00 +0000</pubDate>
+    <description>FCA research by Attest found 12% of 667 UK adults would let an AI agent invest £100 without approving each trade. The regulator told consumers never to give agents their bank logins.</description>
+  </item>
   <item>
     <title>Progress: unintended agent actions rise from 7% to 25% with autonomy</title>
     <link>https://www.vishalkumarsarvade.com/blog/progress-unintended-agent-actions-7-to-25-percent-autonomy/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/aws-context-bbva-agent-accuracy-54-to-89-percent/</guid>
     <pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
     <description>AWS says BBVA&#x27;s loan risk agents answered 54% of questions correctly on raw data and 89% with its new AWS Context graph in early testing. The test details are not public, so treat it as a ceiling.</description>
-  </item>
-  <item>
-    <title>Workday: 30% of customers now license AI, but credit usage is unknown</title>
-    <link>https://www.vishalkumarsarvade.com/blog/workday-ai-licensing-30-percent-credit-usage-undisclosed/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/workday-ai-licensing-30-percent-credit-usage-undisclosed/</guid>
-    <pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
-    <description>Workday says about 30% of its customers license at least one AI product, up from 12% a year ago, and AI ARR passed $750 million. It has not disclosed how much of its prepaid Flex Credits customers actually use.</description>
   </item>
 </channel>
 </rss>
