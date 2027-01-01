@@ -6,7 +6,14 @@
   <atom:link href="https://www.vishalkumarsarvade.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily note on how companies are putting AI agents to work, plus longer posts on Redshift and data architecture. Every source is linked.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 18:53:35 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 18:59:45 +0000</lastBuildDate>
+  <item>
+    <title>Google bars unauthorized AI agents from six ad platform interfaces</title>
+    <link>https://www.vishalkumarsarvade.com/blog/google-bars-ai-agents-ad-platform-interfaces-apis-only/</link>
+    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/google-bars-ai-agents-ad-platform-interfaces-apis-only/</guid>
+    <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+    <description>From January 2027, Google&#x27;s policy bars unauthorized AI agents and scripts from the web interfaces of six ad platforms, including DV360 and Ad Manager. Automation goes through APIs capped at 1,500 requests a minute per project.</description>
+  </item>
   <item>
     <title>FCA: 1 in 8 UK adults would let an AI agent invest without approval</title>
     <link>https://www.vishalkumarsarvade.com/blog/fca-1-in-8-let-agents-invest-never-share-bank-logins/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/ey-99-percent-agent-issues-6-percent-chain-of-control/</guid>
     <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
     <description>EY surveyed 1,754 leaders: 99% had an AI agent issue or near miss in the past year, 41% let agents approve material decisions, and only 6% monitor, detect and recover across most or all agents.</description>
-  </item>
-  <item>
-    <title>BBVA: agent accuracy rose from 54% to 89% once agents got a data map</title>
-    <link>https://www.vishalkumarsarvade.com/blog/aws-context-bbva-agent-accuracy-54-to-89-percent/</link>
-    <guid isPermaLink="true">https://www.vishalkumarsarvade.com/blog/aws-context-bbva-agent-accuracy-54-to-89-percent/</guid>
-    <pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
-    <description>AWS says BBVA&#x27;s loan risk agents answered 54% of questions correctly on raw data and 89% with its new AWS Context graph in early testing. The test details are not public, so treat it as a ceiling.</description>
   </item>
 </channel>
 </rss>
